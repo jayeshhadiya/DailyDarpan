@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-26",
+  "questions": [
+    {
+      "category": "Important Days",
+      "question": "India observed Constitution Day (Samvidhan Divas) on 26 November 2026, marking 77 years since the Constituent Assembly adopted the Constitution. In which year did the Government of India declare 26 November as Constitution Day?",
+      "options": ["2010", "2015", "2019", "2022"],
+      "answer": 1,
+      "explanation": "The Constituent Assembly adopted the Constitution on 26 November 1949, and it came into force on 26 January 1950. The government declared 26 November as Constitution Day in 2015; before that the date was observed as National Law Day. Dr B.R. Ambedkar chaired the Drafting Committee. In 2026, President Droupadi Murmu addressed the Supreme Court's Constitution Day celebration in New Delhi, attended by Chief Justice of India Surya Kant. 26 November is also National Milk Day, the birth anniversary of Dr Verghese Kurien.",
+      "gu": {
+        "question": "ભારતે 26 નવેમ્બર 2026ના રોજ બંધારણ દિવસ (સંવિધાન દિવસ) ઉજવ્યો, જે બંધારણ સભાએ બંધારણ અપનાવ્યાનાં 77 વર્ષ દર્શાવે છે. ભારત સરકારે કયા વર્ષે 26 નવેમ્બરને બંધારણ દિવસ તરીકે જાહેર કર્યો હતો?",
+        "options": ["2010", "2015", "2019", "2022"],
+        "explanation": "બંધારણ સભાએ 26 નવેમ્બર 1949ના રોજ બંધારણ અપનાવ્યું અને તે 26 જાન્યુઆરી 1950થી અમલમાં આવ્યું. સરકારે 2015માં 26 નવેમ્બરને બંધારણ દિવસ જાહેર કર્યો; તે પહેલાં આ દિવસ રાષ્ટ્રીય કાયદા દિવસ તરીકે ઉજવાતો હતો. મુસદ્દા સમિતિના અધ્યક્ષ ડૉ. બી.આર. આંબેડકર હતા. 2026માં રાષ્ટ્રપતિ દ્રૌપદી મુર્મુએ નવી દિલ્હીમાં સુપ્રીમ કોર્ટના બંધારણ દિવસ સમારોહને સંબોધન કર્યું, જેમાં ભારતના મુખ્ય ન્યાયાધીશ સૂર્યકાંત હાજર રહ્યા. 26 નવેમ્બર ડૉ. વર્ગીસ કુરિયનની જન્મજયંતી નિમિત્તે રાષ્ટ્રીય દૂધ દિવસ પણ છે."
+      }
+    },
+    {
+      "category": "Sports",
+      "question": "On 25 November 2026, the Badminton World Federation (BWF) announced the host city of the Thomas and Uber Cup Finals 2028. Which city will host it?",
+      "options": ["Hyderabad", "Guwahati", "Lucknow", "New Delhi"],
+      "answer": 3,
+      "explanation": "New Delhi will host the 2028 Thomas and Uber Cup Finals, India's second time after New Delhi hosted them in 2014. From 2028 the event will expand from 16 to 24 teams. BWF also named Mississauga (Canada) for the 2027 World Championships, Jeonju (South Korea) for the 2029 Sudirman Cup and Paris for the 2030 Thomas and Uber Cup Finals. The Thomas Cup is the men's world team championship and the Uber Cup the women's; India won its first Thomas Cup in 2022.",
+      "gu": {
+        "question": "25 નવેમ્બર 2026ના રોજ બેડમિન્ટન વર્લ્ડ ફેડરેશન (BWF)એ થોમસ અને ઉબેર કપ ફાઇનલ્સ 2028ના યજમાન શહેરની જાહેરાત કરી. કયું શહેર તેની યજમાની કરશે?",
+        "options": ["હૈદરાબાદ", "ગુવાહાટી", "લખનૌ", "નવી દિલ્હી"],
+        "explanation": "2028ની થોમસ અને ઉબેર કપ ફાઇનલ્સ નવી દિલ્હીમાં યોજાશે; 2014માં નવી દિલ્હીમાં યોજાયા પછી ભારત બીજી વાર યજમાની કરશે. 2028થી આ સ્પર્ધામાં ટીમોની સંખ્યા 16થી વધીને 24 થશે. BWFએ 2027ની વર્લ્ડ ચેમ્પિયનશિપ માટે મિસિસૉગા (કેનેડા), 2029ના સુદીરમન કપ માટે જેઓન્જુ (દક્ષિણ કોરિયા) અને 2030ની થોમસ અને ઉબેર કપ ફાઇનલ્સ માટે પેરિસની પણ જાહેરાત કરી. થોમસ કપ પુરુષોની અને ઉબેર કપ મહિલાઓની વિશ્વ ટીમ ચેમ્પિયનશિપ છે; ભારતે 2022માં પ્રથમ વાર થોમસ કપ જીત્યો હતો."
+      }
+    },
+    {
+      "category": "Science & Tech",
+      "question": "China's Shenzhou-24 mission, launched on 25 November 2026 from the Jiuquan Satellite Launch Center, carried the first foreign astronaut to visit the Tiangong space station. Which country is he from?",
+      "options": ["Russia", "Saudi Arabia", "Pakistan", "Thailand"],
+      "answer": 2,
+      "explanation": "Payload specialist Muhammad Zeeshan Ali of Pakistan's space agency SUPARCO flew with Chinese astronauts Tang Hongbo (commander, on his third flight) and Wu Yi on a Long March-2F rocket. He was selected under a China–Pakistan cooperation agreement and is the first Pakistani to reach orbit. He was scheduled for a short stay of about a week and to return on Shenzhou-23. Tiangong's core module is Tianhe; China's first crewed flight was Shenzhou-5 with Yang Liwei in 2003.",
+      "gu": {
+        "question": "25 નવેમ્બર 2026ના રોજ જિઉક્વાન સેટેલાઇટ લૉન્ચ સેન્ટરથી પ્રક્ષેપિત ચીનના શેનઝોઉ-24 મિશનમાં તિયાંગોંગ અવકાશ મથકની મુલાકાત લેનાર પ્રથમ વિદેશી અવકાશયાત્રી સામેલ હતા. તેઓ કયા દેશના છે?",
+        "options": ["રશિયા", "સાઉદી અરેબિયા", "પાકિસ્તાન", "થાઇલેન્ડ"],
+        "explanation": "પાકિસ્તાનની અવકાશ એજન્સી SUPARCOના પેલોડ સ્પેશિયાલિસ્ટ મુહમ્મદ ઝીશાન અલી ચીની અવકાશયાત્રીઓ તાંગ હોંગબો (કમાન્ડર, ત્રીજી ઉડાન) અને વુ યી સાથે લૉન્ગ માર્ચ-2F રોકેટમાં ગયા. ચીન–પાકિસ્તાન સહકાર કરાર હેઠળ તેમની પસંદગી થઈ હતી અને તેઓ ભ્રમણકક્ષામાં પહોંચનાર પ્રથમ પાકિસ્તાની છે. તેમનું રોકાણ આશરે એક અઠવાડિયાનું હતું અને તેઓ શેનઝોઉ-23 દ્વારા પરત ફરવાના હતા. તિયાંગોંગનું મુખ્ય મોડ્યુલ તિયાનહે છે; ચીનની પ્રથમ માનવસહિત ઉડાન 2003માં યાંગ લિવેઈ સાથે શેનઝોઉ-5 હતી."
+      }
+    },
+    {
+      "category": "States",
+      "question": "On 25 November 2026, the foundation stone of Northeast India's first defence manufacturing facility, to be built by Speed4 Defence Systems at Tulsibari near Rangia, was laid. In which state is it?",
+      "options": ["Meghalaya", "Tripura", "Assam", "Arunachal Pradesh"],
+      "answer": 2,
+      "explanation": "Assam Chief Minister Himanta Biswa Sarma laid the foundation stone at the AIDC Industrial Estate in Tulsibari, Rangia, in Kamrup district. Speed4 Defence Systems Pvt Ltd will invest about ₹50 crore on 14 acres, with production planned from January 2028 and about 150 direct jobs. AIDC is the Assam Industrial Development Corporation. Uttar Pradesh and Tamil Nadu host India's two Defence Industrial Corridors.",
+      "gu": {
+        "question": "25 નવેમ્બર 2026ના રોજ રંગિયા નજીક તુલસીબારીમાં સ્પીડ4 ડિફેન્સ સિસ્ટમ્સ દ્વારા બનનારી પૂર્વોત્તર ભારતની પ્રથમ સંરક્ષણ ઉત્પાદન સુવિધાનો શિલાન્યાસ થયો. તે કયા રાજ્યમાં છે?",
+        "options": ["મેઘાલય", "ત્રિપુરા", "આસામ", "અરુણાચલ પ્રદેશ"],
+        "explanation": "આસામના મુખ્યમંત્રી હિમંત બિસ્વા સરમાએ કામરૂપ જિલ્લાના રંગિયા ખાતે તુલસીબારીની AIDC ઔદ્યોગિક વસાહતમાં શિલાન્યાસ કર્યો. સ્પીડ4 ડિફેન્સ સિસ્ટમ્સ પ્રા. લિ. 14 એકરમાં આશરે ₹50 કરોડનું રોકાણ કરશે; ઉત્પાદન જાન્યુઆરી 2028થી શરૂ થવાનું આયોજન છે અને આશરે 150 પ્રત્યક્ષ રોજગાર સર્જાશે. AIDC એટલે આસામ ઔદ્યોગિક વિકાસ નિગમ. ભારતના બે સંરક્ષણ ઔદ્યોગિક કોરિડોર ઉત્તર પ્રદેશ અને તમિલનાડુમાં છે."
+      }
+    },
+    {
+      "category": "National",
+      "question": "On 25 November 2026, the Union Cabinet approved the continuation of the Department of Posts' Postal Operations Scheme for 2026–27 to 2030–31. What is its outlay?",
+      "options": ["₹750 crore", "₹1,900 crore", "₹2,450 crore", "₹1,141 crore"],
+      "answer": 3,
+      "explanation": "The Postal Operations Scheme, a Central Sector Scheme with six components to modernise India Post, gets ₹1,141 crore for the 16th Finance Commission cycle (2026–27 to 2030–31). The Cabinet also approved continuing the Estates Management Scheme with ₹1,491 crore, taking the two schemes to ₹2,632 crore in all. The Department of Posts works under the Ministry of Communications. The Cabinet is chaired by Prime Minister Narendra Modi.",
+      "gu": {
+        "question": "25 નવેમ્બર 2026ના રોજ કેન્દ્રીય મંત્રીમંડળે ટપાલ વિભાગની 'પોસ્ટલ ઑપરેશન્સ સ્કીમ'ને 2026–27થી 2030–31 સુધી ચાલુ રાખવા મંજૂરી આપી. તેનો ખર્ચ કેટલો છે?",
+        "options": ["₹750 કરોડ", "₹1,900 કરોડ", "₹2,450 કરોડ", "₹1,141 કરોડ"],
+        "explanation": "ઇન્ડિયા પોસ્ટના આધુનિકીકરણ માટે છ ઘટકો ધરાવતી કેન્દ્રીય ક્ષેત્રની પોસ્ટલ ઑપરેશન્સ સ્કીમને 16મા નાણાં પંચના સમયગાળા (2026–27થી 2030–31) માટે ₹1,141 કરોડ મળશે. મંત્રીમંડળે ₹1,491 કરોડ સાથે એસ્ટેટ્સ મેનેજમેન્ટ સ્કીમ ચાલુ રાખવાને પણ મંજૂરી આપી, જેથી બંને યોજનાઓનો કુલ ખર્ચ ₹2,632 કરોડ થાય છે. ટપાલ વિભાગ સંચાર મંત્રાલય હેઠળ કાર્ય કરે છે. મંત્રીમંડળના અધ્યક્ષ વડાપ્રધાન નરેન્દ્ર મોદી છે."
+      }
+    },
+    {
+      "category": "International",
+      "question": "The 8th NSA-level meeting of the Colombo Security Conclave, held on 25 November 2026, adopted a Roadmap of Cooperation for 2026–2027. Which country hosted the meeting?",
+      "options": ["Maldives", "Sri Lanka", "Mauritius", "Bangladesh"],
+      "answer": 0,
+      "explanation": "The meeting was hosted by Maldives National Security Advisor Ibrahim Latheef, and India's delegation was led by NSA Ajit Doval. The roadmap covers five pillars: maritime safety and security; countering terrorism and radicalisation; combating trafficking and transnational organised crime; cyber security and protection of critical infrastructure; and humanitarian assistance and disaster relief. Members welcomed Vice Admiral (Retd) S.N. Ghormade as the Conclave's first Secretary General, and Australia and Malaysia attended as guests. The grouping began in 2011 as a trilateral maritime security framework of India, Sri Lanka and the Maldives, and its charter and secretariat agreement were signed in Colombo in August 2024.",
+      "gu": {
+        "question": "25 નવેમ્બર 2026ના રોજ યોજાયેલી કોલંબો સિક્યુરિટી કૉન્ક્લેવની 8મી NSA-સ્તરની બેઠકમાં 2026–2027 માટેનો સહકાર રોડમેપ અપનાવાયો. આ બેઠકનું યજમાન કયો દેશ હતો?",
+        "options": ["માલદીવ", "શ્રીલંકા", "મોરેશિયસ", "બાંગ્લાદેશ"],
+        "explanation": "બેઠકનું યજમાનપદ માલદીવના રાષ્ટ્રીય સુરક્ષા સલાહકાર ઇબ્રાહિમ લતીફે સંભાળ્યું, અને ભારતના પ્રતિનિધિમંડળનું નેતૃત્વ NSA અજિત ડોભાલે કર્યું. રોડમેપમાં પાંચ સ્તંભ છે: દરિયાઈ સલામતી અને સુરક્ષા; આતંકવાદ અને કટ્ટરવાદનો સામનો; તસ્કરી અને આંતરરાષ્ટ્રીય સંગઠિત ગુનાઓ સામે લડત; સાયબર સુરક્ષા અને મહત્વપૂર્ણ માળખાનું રક્ષણ; તથા માનવીય સહાય અને આપત્તિ રાહત. સભ્યોએ વાઇસ એડમિરલ (નિવૃત્ત) એસ.એન. ઘોરમડેને કૉન્ક્લેવના પ્રથમ સેક્રેટરી જનરલ તરીકે આવકાર્યા, અને ઑસ્ટ્રેલિયા તથા મલેશિયાએ મહેમાન તરીકે ભાગ લીધો. આ જૂથની શરૂઆત 2011માં ભારત, શ્રીલંકા અને માલદીવના ત્રિપક્ષીય દરિયાઈ સુરક્ષા માળખા તરીકે થઈ હતી, અને તેનું ચાર્ટર તથા સચિવાલય કરાર ઑગસ્ટ 2024માં કોલંબોમાં થયા હતા."
+      }
+    },
+    {
+      "category": "Schemes",
+      "question": "Under an MoU signed on 25 November 2026 between the Department of Drinking Water and Sanitation and the Directorate General of Training, how many 'Nal Jal Mitras' are to be trained at least under Jal Jeevan Mission 2.0?",
+      "options": ["50,000", "1 lakh", "2 lakh", "5 lakh"],
+      "answer": 1,
+      "explanation": "The programme will train and certify at least 1 lakh candidates in rural water supply operation and maintenance, at an estimated cost of about ₹111.93 crore borne by the Department of Drinking Water and Sanitation (Ministry of Jal Shakti). It is offered as an elective to current and recent Fitter and Plumber trainees at government ITIs and NSTIs, who get an NSQF-aligned short-term training certificate from the DGT along with their National Trade Certificate. Union Jal Shakti Minister C.R. Patil attended the signing. The Jal Jeevan Mission was launched in August 2019 to give every rural household a tap water connection.",
+      "gu": {
+        "question": "પેયજળ અને સ્વચ્છતા વિભાગ અને ડાયરેક્ટોરેટ જનરલ ઑફ ટ્રેનિંગ વચ્ચે 25 નવેમ્બર 2026ના રોજ થયેલા MoU હેઠળ જલ જીવન મિશન 2.0 અંતર્ગત ઓછામાં ઓછા કેટલા 'નલ જલ મિત્ર'ને તાલીમ અપાશે?",
+        "options": ["50,000", "1 લાખ", "2 લાખ", "5 લાખ"],
+        "explanation": "આ કાર્યક્રમ હેઠળ ઓછામાં ઓછા 1 લાખ ઉમેદવારોને ગ્રામીણ પાણી પુરવઠાના સંચાલન અને જાળવણીની તાલીમ અને પ્રમાણપત્ર અપાશે; આશરે ₹111.93 કરોડનો અંદાજિત ખર્ચ પેયજળ અને સ્વચ્છતા વિભાગ (જળ શક્તિ મંત્રાલય) ભોગવશે. તે સરકારી ITI અને NSTIમાં ફિટર અને પ્લમ્બર ટ્રેડના વર્તમાન અને તાજેતરમાં પાસ થયેલા તાલીમાર્થીઓ માટે વૈકલ્પિક વિષય તરીકે છે, જેમને નેશનલ ટ્રેડ સર્ટિફિકેટ ઉપરાંત DGT તરફથી NSQF-સુસંગત ટૂંકા ગાળાની તાલીમનું પ્રમાણપત્ર મળશે. કેન્દ્રીય જળ શક્તિ મંત્રી સી.આર. પાટીલ હસ્તાક્ષર સમારોહમાં હાજર હતા. દરેક ગ્રામીણ ઘરને નળથી પાણીનું જોડાણ આપવા જલ જીવન મિશન ઑગસ્ટ 2019માં શરૂ કરાયું હતું."
+      }
+    },
+    {
+      "category": "Agriculture",
+      "question": "According to the final estimates released by Union Agriculture Minister Shivraj Singh Chouhan on 26 November 2026, what was India's record foodgrain production in 2025–26?",
+      "options": ["341.6 million tonnes", "357.7 million tonnes", "378.5 million tonnes", "402.3 million tonnes"],
+      "answer": 2,
+      "explanation": "Foodgrain output reached a record of about 378.5 million tonnes (3,785.38 lakh tonnes), roughly 20.8 million tonnes more than the 357.7 million tonnes of 2024–25. Rice was about 155.15 million tonnes and wheat about 122.06 million tonnes, while oilseeds touched an all-time high of about 43.26 million tonnes. The first advance estimates for kharif 2026–27 put kharif foodgrain output at about 167.14 million tonnes. Crop estimates are released by the Ministry of Agriculture and Farmers Welfare.",
+      "gu": {
+        "question": "કેન્દ્રીય કૃષિ મંત્રી શિવરાજ સિંહ ચૌહાણે 26 નવેમ્બર 2026ના રોજ જાહેર કરેલા અંતિમ અંદાજ મુજબ 2025–26માં ભારતનું વિક્રમી અનાજ ઉત્પાદન કેટલું હતું?",
+        "options": ["341.6 મિલિયન ટન", "357.7 મિલિયન ટન", "378.5 મિલિયન ટન", "402.3 મિલિયન ટન"],
+        "explanation": "અનાજ ઉત્પાદન આશરે 378.5 મિલિયન ટન (3,785.38 લાખ ટન)ના વિક્રમી સ્તરે પહોંચ્યું, જે 2024–25ના 357.7 મિલિયન ટન કરતાં લગભગ 20.8 મિલિયન ટન વધુ છે. ચોખાનું ઉત્પાદન આશરે 155.15 મિલિયન ટન અને ઘઉંનું આશરે 122.06 મિલિયન ટન રહ્યું, જ્યારે તેલીબિયાં આશરે 43.26 મિલિયન ટનની સર્વોચ્ચ સપાટીએ પહોંચ્યાં. ખરીફ 2026–27 માટેના પ્રથમ આગોતરા અંદાજમાં ખરીફ અનાજ ઉત્પાદન આશરે 167.14 મિલિયન ટન મુકાયું છે. પાક અંદાજ કૃષિ અને ખેડૂત કલ્યાણ મંત્રાલય જાહેર કરે છે."
+      }
+    },
+    {
+      "category": "Economy",
+      "question": "Punjab National Bank (PNB) signed an MoU on 25 November 2026 to cooperate on acquisition financing for clients in India. Which foreign bank is its partner?",
+      "options": ["HSBC", "MUFG Bank", "Mizuho Bank", "Deutsche Bank"],
+      "answer": 3,
+      "explanation": "PNB and Deutsche Bank AG agreed to work together on acquisition financing through underwriting, arrangement, participation, syndication, referral and facilitation, depending on each client's needs. Each bank keeps its own independent decision-making, and no deal value was disclosed. The tie-up follows the RBI's framework allowing Indian banks to finance company acquisitions, under which a bank can fund up to 75% of the deal value. PNB began operations in Lahore in 1895 and is headquartered in New Delhi.",
+      "gu": {
+        "question": "પંજાબ નેશનલ બેંક (PNB)એ ભારતમાં ગ્રાહકો માટે એક્વિઝિશન ફાઇનાન્સિંગ (કંપની ખરીદી માટે ધિરાણ)માં સહકાર માટે 25 નવેમ્બર 2026ના રોજ MoU કર્યો. તેની ભાગીદાર વિદેશી બેંક કઈ છે?",
+        "options": ["HSBC", "MUFG બેંક", "મિઝુહો બેંક", "ડૉઇશ બેંક"],
+        "explanation": "PNB અને ડૉઇશ બેંક AG દરેક ગ્રાહકની જરૂરિયાત મુજબ અંડરરાઇટિંગ, વ્યવસ્થા, ભાગીદારી, સિન્ડિકેશન, રેફરલ અને સુવિધા દ્વારા એક્વિઝિશન ફાઇનાન્સિંગમાં સાથે કામ કરવા સંમત થયાં. બંને બેંક પોતાના નિર્ણયો સ્વતંત્ર રીતે લેશે, અને કોઈ સોદાની રકમ જાહેર કરાઈ નથી. આ જોડાણ ભારતીય બેંકોને કંપનીઓની ખરીદી માટે ધિરાણ આપવાની છૂટ આપતા RBIના માળખા પછી થયું છે, જે હેઠળ બેંક સોદાની રકમના 75% સુધી ધિરાણ આપી શકે છે. PNBએ 1895માં લાહોરમાં કામકાજ શરૂ કર્યું હતું અને તેનું મુખ્યાલય નવી દિલ્હીમાં છે."
+      }
+    },
+    {
+      "category": "Awards",
+      "question": "The National Gopal Ratna Awards 2026 were to be presented on National Milk Day, 26 November 2026, in Patna. Muralidharan Nair, who won first rank in the Best Dairy Farmer category, is from which state?",
+      "options": ["Gujarat", "Kerala", "Punjab", "Haryana"],
+      "answer": 1,
+      "explanation": "Muralidharan Nair of Kottayam district, Kerala, won first rank among dairy farmers rearing indigenous cattle and buffalo breeds, which carries ₹5 lakh (second and third ranks get ₹3 lakh and ₹2 lakh). TND 93 Thatchur MPCS of Tamil Nadu came first among dairy cooperatives, and Subhankar Nandi of Hooghly, West Bengal, among artificial insemination technicians. The Department of Animal Husbandry and Dairying received 1,583 applications. The national celebration was scheduled at Bapu Sabhagar, Patna, Bihar.",
+      "gu": {
+        "question": "રાષ્ટ્રીય ગોપાલ રત્ન પુરસ્કાર 2026 રાષ્ટ્રીય દૂધ દિવસે, 26 નવેમ્બર 2026ના રોજ પટનામાં એનાયત થવાના હતા. શ્રેષ્ઠ ડેરી ખેડૂત શ્રેણીમાં પ્રથમ ક્રમ મેળવનાર મુરલીધરન નાયર કયા રાજ્યના છે?",
+        "options": ["ગુજરાત", "કેરળ", "પંજાબ", "હરિયાણા"],
+        "explanation": "કેરળના કોટ્ટાયમ જિલ્લાના મુરલીધરન નાયરે દેશી ગાય અને ભેંસની ઓલાદો ઉછેરતા ડેરી ખેડૂતોમાં પ્રથમ ક્રમ મેળવ્યો, જેમાં ₹5 લાખનું ઇનામ છે (બીજા અને ત્રીજા ક્રમને ₹3 લાખ અને ₹2 લાખ). ડેરી સહકારી મંડળીઓમાં તમિલનાડુની TND 93 થાચુર MPCS અને કૃત્રિમ બીજદાન ટેકનિશિયનોમાં પશ્ચિમ બંગાળના હુગલીના સુભંકર નંદી પ્રથમ રહ્યા. પશુપાલન અને ડેરી વિભાગને 1,583 અરજીઓ મળી હતી. રાષ્ટ્રીય સમારોહ બિહારના પટનામાં બાપુ સભાગારમાં યોજવાનું નક્કી થયું હતું."
+      }
+    }
+  ],
+  "sources": [
+    { "name": "AffairsCloud: Current Affairs 27 November 2026", "url": "https://affairscloud.com/current-affairs-27-november-2026/" },
+    { "name": "SSBCrack Exams: Current Affairs 26 November 2026", "url": "https://www.ssbcrackexams.com/current-affairs-26-november-2026/" },
+    { "name": "The Tribune: Colombo Security Conclave adopts 2026–2027 cooperation roadmap", "url": "https://www.tribuneindia.com/news/ajit-doval/colombo-security-conclave-adopts-2026-2027-cooperation-roadmap-at-8th-nsa-level-meet-in-maldives" },
+    { "name": "Bankersadda: Daily Current Affairs 26th November 2026", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-26th-november-2026/" }
+  ]
+}

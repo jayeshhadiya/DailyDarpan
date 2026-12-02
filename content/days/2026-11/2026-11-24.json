@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-24",
+  "questions": [
+    {
+      "category": "Science & Tech",
+      "question": "On 23 November 2026, Noida-based IG Defence test-fired JWALA MK-1 at the Pokhran range in Rajasthan, calling it India's first autonomous system of its kind. What is JWALA MK-1?",
+      "options": ["An anti-tank guided missile", "A counter-drone (counter-UAS) micro-missile system", "A ship-launched cruise missile", "A ballistic missile interceptor"],
+      "answer": 1,
+      "explanation": "JWALA MK-1 is a hard-kill counter-drone system that fires micro-missiles to destroy hostile drones, with a range of up to about 5 km. It is linked to GRID, the company's AI-based battle-management system, which helps detect, classify and engage targets. In the trial it was fired from a 4x4 vehicle. In October 2026 the company had tested two solid rocket motors for the missile. Pokhran, in Jaisalmer district, was the site of India's nuclear tests in 1974 and 1998.",
+      "gu": {
+        "question": "23 નવેમ્બર 2026ના રોજ નોઇડા સ્થિત IG ડિફેન્સે રાજસ્થાનની પોખરણ રેન્જમાં JWALA MK-1નું પરીક્ષણ ફાયરિંગ કર્યું અને તેને આ પ્રકારની ભારતની પ્રથમ સ્વાયત્ત પ્રણાલી ગણાવી. JWALA MK-1 શું છે?",
+        "options": ["ટેન્ક વિરોધી ગાઇડેડ મિસાઇલ", "ડ્રોન વિરોધી (કાઉન્ટર-UAS) માઇક્રો-મિસાઇલ પ્રણાલી", "જહાજ પરથી છોડાતી ક્રૂઝ મિસાઇલ", "બેલિસ્ટિક મિસાઇલ ઇન્ટરસેપ્ટર"],
+        "explanation": "JWALA MK-1 દુશ્મન ડ્રોનનો નાશ કરવા માઇક્રો-મિસાઇલ છોડતી 'હાર્ડ-કિલ' ડ્રોન વિરોધી પ્રણાલી છે, જેની રેન્જ આશરે 5 કિમી સુધીની છે. તે કંપનીની AI આધારિત બેટલ-મેનેજમેન્ટ પ્રણાલી GRID સાથે જોડાયેલી છે, જે લક્ષ્યો શોધવા, વર્ગીકૃત કરવા અને તેમના પર પ્રહાર કરવામાં મદદ કરે છે. પરીક્ષણમાં તેને 4x4 વાહન પરથી છોડવામાં આવી. ઓક્ટોબર 2026માં કંપનીએ આ મિસાઇલ માટેની બે ઘન ઇંધણ રૉકેટ મોટરનું પરીક્ષણ કર્યું હતું. જેસલમેર જિલ્લાનું પોખરણ 1974 અને 1998નાં ભારતનાં પરમાણુ પરીક્ષણોનું સ્થળ હતું."
+      }
+    },
+    {
+      "category": "Economy",
+      "question": "In its 2026 list of Domestic Systemically Important Banks (D-SIBs), the RBI kept the same three banks in the same buckets as in 2025. Which bank is in the highest bucket, bucket 4, with an extra CET1 requirement of 0.80% of risk-weighted assets?",
+      "options": ["State Bank of India", "HDFC Bank", "ICICI Bank", "Axis Bank"],
+      "answer": 0,
+      "explanation": "SBI stays in bucket 4 (0.80% additional Common Equity Tier 1 capital), HDFC Bank in bucket 2 (0.40%) and ICICI Bank in bucket 1 (0.20%). No bank is in bucket 3 or 5. The list is based on data as of 31 March 2026. D-SIBs are banks considered 'too big to fail', so they must hold extra capital. The RBI named SBI and ICICI Bank as D-SIBs in 2015 and added HDFC Bank in 2017.",
+      "gu": {
+        "question": "RBIની 2026ની ડોમેસ્ટિક સિસ્ટમિકલી ઇમ્પોર્ટન્ટ બેંક્સ (D-SIBs)ની યાદીમાં એ જ ત્રણ બેંકો 2025ના જ બકેટમાં રહી. જોખમ-ભારિત અસ્કયામતોના 0.80% વધારાની CET1 જરૂરિયાત સાથે સૌથી ઊંચા બકેટ 4માં કઈ બેંક છે?",
+        "options": ["સ્ટેટ બેંક ઑફ ઇન્ડિયા", "HDFC બેંક", "ICICI બેંક", "એક્સિસ બેંક"],
+        "explanation": "SBI બકેટ 4 (0.80% વધારાની કોમન ઇક્વિટી ટિયર 1 મૂડી), HDFC બેંક બકેટ 2 (0.40%) અને ICICI બેંક બકેટ 1 (0.20%)માં છે. બકેટ 3 કે 5માં કોઈ બેંક નથી. આ યાદી 31 માર્ચ 2026ના આંકડા પર આધારિત છે. D-SIBs એવી બેંકો છે જે 'નિષ્ફળ થવા દેવા માટે ખૂબ મોટી' ગણાય છે, તેથી તેમણે વધારાની મૂડી રાખવી પડે છે. RBIએ 2015માં SBI અને ICICI બેંકને D-SIB જાહેર કરી હતી અને 2017માં HDFC બેંક ઉમેરાઈ."
+      }
+    },
+    {
+      "category": "Defence",
+      "question": "Garden Reach Shipbuilders and Engineers (GRSE) delivered 'Ashank', the sixth of eight anti-submarine warfare shallow water craft it is building, to the Indian Navy on 23 November 2026. To which class do these craft belong?",
+      "options": ["Arnala class", "Kamorta class", "Mahe class", "Nilgiri class"],
+      "answer": 0,
+      "explanation": "Ashank was handed over at Visakhapatnam. It is GRSE's 120th warship and the 82nd it has delivered to the Indian Navy, with about 88% indigenous content. The craft carry lightweight torpedoes, indigenous anti-submarine rockets and shallow-water sonar for coastal anti-submarine work. The first of the class, Arnala, was delivered in May 2025. GRSE is a Kolkata-based Navratna defence PSU under the Ministry of Defence.",
+      "gu": {
+        "question": "ગાર્ડન રીચ શિપબિલ્ડર્સ એન્ડ એન્જિનિયર્સ (GRSE)એ 23 નવેમ્બર 2026ના રોજ તે બનાવી રહેલાં આઠ એન્ટી-સબમરીન વૉરફેર શૅલો વૉટર ક્રાફ્ટમાંથી છઠ્ઠું 'અશંક' ભારતીય નૌકાદળને સોંપ્યું. આ ક્રાફ્ટ કયા વર્ગ (class)નાં છે?",
+        "options": ["અર્નાલા વર્ગ", "કમોર્ટા વર્ગ", "માહે વર્ગ", "નીલગિરિ વર્ગ"],
+        "explanation": "અશંક વિશાખાપટ્ટનમમાં સોંપાયું. તે GRSEનું 120મું યુદ્ધજહાજ અને ભારતીય નૌકાદળને સોંપાયેલું 82મું જહાજ છે, જેમાં આશરે 88% સ્વદેશી સામગ્રી છે. દરિયાકાંઠે સબમરીન વિરોધી કામગીરી માટે તેમાં હળવા ટોર્પિડો, સ્વદેશી એન્ટી-સબમરીન રૉકેટ અને છીછરા પાણીનું સોનાર છે. આ વર્ગનું પ્રથમ જહાજ અર્નાલા મે 2025માં સોંપાયું હતું. GRSE કોલકાતા સ્થિત, સંરક્ષણ મંત્રાલય હેઠળનું નવરત્ન સંરક્ષણ PSU છે."
+      }
+    },
+    {
+      "category": "Energy",
+      "question": "Unit 1 of the Kaiga Generating Station (KGS-1) attained criticality again on 22 November 2026, about 600 days after it was shut down for major refurbishment. In which state is the Kaiga nuclear power station?",
+      "options": ["Tamil Nadu", "Rajasthan", "Karnataka", "Gujarat"],
+      "answer": 2,
+      "explanation": "Kaiga is in Uttara Kannada district, Karnataka, and is run by the Nuclear Power Corporation of India Ltd (NPCIL) under the Department of Atomic Energy. KGS-1 was shut on 1 April 2025 for En-Masse Coolant Channel Replacement and feeder replacement; NPCIL said it was the fastest such restart in its fleet. The station has four 220 MWe pressurised heavy water reactors (PHWRs), and two 700 MWe units (Kaiga 5 and 6) are under construction.",
+      "gu": {
+        "question": "કૈગા જનરેટિંગ સ્ટેશનના યુનિટ 1 (KGS-1)એ મોટા નવીનીકરણ માટે બંધ કરાયાના આશરે 600 દિવસ પછી 22 નવેમ્બર 2026ના રોજ ફરી ક્રિટિકાલિટી હાંસલ કરી. કૈગા પરમાણુ વીજ મથક કયા રાજ્યમાં છે?",
+        "options": ["તમિલનાડુ", "રાજસ્થાન", "કર્ણાટક", "ગુજરાત"],
+        "explanation": "કૈગા કર્ણાટકના ઉત્તર કન્નડ જિલ્લામાં છે અને અણુ ઊર્જા વિભાગ હેઠળનું ન્યુક્લિયર પાવર કોર્પોરેશન ઑફ ઇન્ડિયા લિ. (NPCIL) તેનું સંચાલન કરે છે. KGS-1ને કૂલન્ટ ચૅનલ અને ફીડર બદલવા માટે 1 એપ્રિલ 2025ના રોજ બંધ કરાયું હતું; NPCILના જણાવ્યા મુજબ તેના કાફલામાં આ પ્રકારનું આ સૌથી ઝડપી પુનઃપ્રારંભ છે. મથકમાં 220 MWeના ચાર પ્રેશરાઇઝ્ડ હેવી વૉટર રિએક્ટર (PHWR) છે અને 700 MWeના બે યુનિટ (કૈગા 5 અને 6) નિર્માણાધીન છે."
+      }
+    },
+    {
+      "category": "States",
+      "question": "On 23 November 2026, West Bengal Chief Minister Suvendu Adhikari said a resolution to rename the state would be tabled in the Assembly on 9 December 2026. What new name has the state Cabinet approved?",
+      "options": ["Bangla", "Banga", "Gaur Banga", "Paschim Banga"],
+      "answer": 3,
+      "explanation": "The Cabinet approved the name 'Paschim Banga', and Adhikari said it should be written the same way in English. The resolution will be tabled in the winter session (4–14 December) and then sent to the Union Government. Under Article 3 of the Constitution, only Parliament can change a state's name by law. In 2018 the Assembly had passed a resolution to rename the state 'Bangla', but the Centre did not clear it.",
+      "gu": {
+        "question": "23 નવેમ્બર 2026ના રોજ પશ્ચિમ બંગાળના મુખ્યમંત્રી શુભેન્દુ અધિકારીએ જણાવ્યું કે રાજ્યનું નામ બદલવાનો ઠરાવ 9 ડિસેમ્બર 2026ના રોજ વિધાનસભામાં રજૂ થશે. રાજ્ય મંત્રીમંડળે કયા નવા નામને મંજૂરી આપી છે?",
+        "options": ["બાંગ્લા", "બંગ", "ગૌડ બંગ", "પશ્ચિમ બંગ"],
+        "explanation": "મંત્રીમંડળે 'પશ્ચિમ બંગ' (Paschim Banga) નામને મંજૂરી આપી અને અધિકારીએ કહ્યું કે અંગ્રેજીમાં પણ તે એ જ રીતે લખાવું જોઈએ. આ ઠરાવ શિયાળુ સત્ર (4–14 ડિસેમ્બર)માં રજૂ થશે અને પછી કેન્દ્ર સરકારને મોકલાશે. બંધારણના અનુચ્છેદ 3 હેઠળ માત્ર સંસદ કાયદા દ્વારા કોઈ રાજ્યનું નામ બદલી શકે છે. 2018માં વિધાનસભાએ રાજ્યનું નામ 'બાંગ્લા' કરવાનો ઠરાવ પસાર કર્યો હતો, પરંતુ કેન્દ્રે તેને મંજૂરી આપી ન હતી."
+      }
+    },
+    {
+      "category": "Awards",
+      "question": "Lakshminarayana Rao of the Indian Institute of Science won the Food Security category of the 2026 Tata Transformation Prize, announced on 23 November 2026. What was he recognised for?",
+      "options": ["A drought-tolerant millet variety", "Nano-urea for paddy", "A soil-sensing drone", "Plasma-activated water as an alternative to nitrogen fertilisers"],
+      "answer": 3,
+      "explanation": "The prize is given by the New York Academy of Sciences with Tata Sons, and each winner gets ₹2 crore. Amol Kulkarni of CSIR-National Chemical Laboratory won the Sustainability category for solvent-free manufacturing using screw reactors. Colin Jamora of the Shiv Nadar Institution of Eminence won the Healthcare category for using hair-follicle stem cells to treat diabetic foot ulcers. The winners were chosen from 217 nominations from 19 states, and the ceremony is set for Mumbai in December 2026.",
+      "gu": {
+        "question": "23 નવેમ્બર 2026ના રોજ જાહેર થયેલા 2026ના ટાટા ટ્રાન્સફોર્મેશન પ્રાઇઝની ખાદ્ય સુરક્ષા શ્રેણીમાં ભારતીય વિજ્ઞાન સંસ્થાન (IISc)ના લક્ષ્મીનારાયણ રાવ વિજેતા બન્યા. તેમને શેના માટે સન્માનિત કરાયા?",
+        "options": ["દુષ્કાળ સહનશીલ બાજરીની જાત", "ડાંગર માટે નેનો-યુરિયા", "જમીન તપાસતું ડ્રોન", "નાઇટ્રોજન ખાતરના વિકલ્પ તરીકે પ્લાઝ્મા-એક્ટિવેટેડ પાણી"],
+        "explanation": "આ પુરસ્કાર ન્યૂયોર્ક એકેડેમી ઑફ સાયન્સિસ ટાટા સન્સ સાથે મળીને આપે છે અને દરેક વિજેતાને ₹2 કરોડ મળે છે. CSIR-રાષ્ટ્રીય રાસાયણિક પ્રયોગશાળાના અમોલ કુલકર્ણીએ સ્ક્રૂ રિએક્ટર વડે દ્રાવક-મુક્ત ઉત્પાદન માટે ટકાઉપણું શ્રેણી જીતી. શિવ નાદર ઇન્સ્ટિટ્યૂશન ઑફ એમિનન્સના કોલિન જમોરાએ ડાયાબિટીક પગના ચાંદાની સારવાર માટે વાળના ફોલિકલના સ્ટેમ સેલના ઉપયોગ માટે આરોગ્ય શ્રેણી જીતી. 19 રાજ્યોનાં 217 નામાંકનોમાંથી વિજેતાઓ પસંદ કરાયા અને સમારોહ ડિસેમ્બર 2026માં મુંબઈમાં યોજાશે."
+      }
+    },
+    {
+      "category": "Sports",
+      "question": "At an Extraordinary FIFA Congress on 23 November 2026, FIFA confirmed the hosts of the 2031 and 2035 Women's World Cups. Which country will host the 2035 edition?",
+      "options": ["Brazil", "Australia", "Spain", "United Kingdom"],
+      "answer": 3,
+      "explanation": "The 2035 tournament will be held across England, Scotland, Wales and Northern Ireland, the first time all four UK football associations host together. The 2031 edition goes to the USA, Mexico, Costa Rica and Jamaica; it will be the first Women's World Cup with 48 teams. Neither bid had a rival. The next edition, in 2027, is in Brazil. FIFA was founded in 1904 in Paris and has its headquarters in Zurich, Switzerland.",
+      "gu": {
+        "question": "23 નવેમ્બર 2026ની અસાધારણ FIFA કોંગ્રેસમાં FIFAએ 2031 અને 2035ના મહિલા વિશ્વ કપના યજમાનોને મંજૂરી આપી. 2035ની આવૃત્તિનું યજમાન કયો દેશ બનશે?",
+        "options": ["બ્રાઝિલ", "ઑસ્ટ્રેલિયા", "સ્પેન", "યુનાઇટેડ કિંગડમ"],
+        "explanation": "2035ની સ્પર્ધા ઇંગ્લેન્ડ, સ્કોટલેન્ડ, વેલ્સ અને ઉત્તરી આયર્લેન્ડમાં યોજાશે; UKનાં ચારેય ફૂટબૉલ સંઘો પ્રથમ વખત સાથે મળીને યજમાની કરશે. 2031ની આવૃત્તિ USA, મેક્સિકો, કોસ્ટા રિકા અને જમૈકાને મળી છે; તે 48 ટીમો ધરાવતો પ્રથમ મહિલા વિશ્વ કપ હશે. બેમાંથી એક પણ દાવેદારી સામે હરીફ ન હતો. આગામી આવૃત્તિ 2027માં બ્રાઝિલમાં છે. FIFAની સ્થાપના 1904માં પેરિસમાં થઈ હતી અને તેનું મુખ્યાલય ઝ્યુરિક, સ્વિટ્ઝર્લેન્ડમાં છે."
+      }
+    },
+    {
+      "category": "Schemes",
+      "question": "The Union Health Ministry said on 21 November 2026 that India had given over 1 crore doses under its free national HPV vaccination campaign in less than nine months. Girls of what age are covered by the campaign?",
+      "options": ["9 years", "12 years", "14 years", "16 years"],
+      "answer": 2,
+      "explanation": "The campaign, launched by PM Narendra Modi in February 2026, gives a free single dose of HPV vaccine to 14-year-old girls at government health facilities. The 1 crore doses cover about 87% of the yearly target of about 1.2 crore girls. Uttar Pradesh leads with over 29 lakh girls vaccinated, followed by Bihar and Gujarat. The human papillomavirus (HPV) causes most cases of cervical cancer, one of the most common cancers among Indian women.",
+      "gu": {
+        "question": "કેન્દ્રીય આરોગ્ય મંત્રાલયે 21 નવેમ્બર 2026ના રોજ જણાવ્યું કે ભારતે નિઃશુલ્ક રાષ્ટ્રીય HPV રસીકરણ અભિયાન હેઠળ નવ મહિનાથી ઓછા સમયમાં 1 કરોડથી વધુ ડોઝ આપ્યા. આ અભિયાનમાં કઈ ઉંમરની કન્યાઓને આવરી લેવાય છે?",
+        "options": ["9 વર્ષ", "12 વર્ષ", "14 વર્ષ", "16 વર્ષ"],
+        "explanation": "ફેબ્રુઆરી 2026માં વડાપ્રધાન નરેન્દ્ર મોદીએ શરૂ કરેલા આ અભિયાનમાં 14 વર્ષની કન્યાઓને સરકારી આરોગ્ય કેન્દ્રોમાં HPV રસીનો એક નિઃશુલ્ક ડોઝ અપાય છે. 1 કરોડ ડોઝ આશરે 1.2 કરોડ કન્યાઓના વાર્ષિક લક્ષ્યના લગભગ 87% જેટલા છે. 29 લાખથી વધુ રસીકૃત કન્યાઓ સાથે ઉત્તર પ્રદેશ મોખરે છે, ત્યારબાદ બિહાર અને ગુજરાત છે. હ્યુમન પેપિલોમાવાયરસ (HPV) ગર્ભાશયના મુખના કેન્સર (સર્વાઇકલ કેન્સર)ના મોટા ભાગના કિસ્સાઓનું કારણ છે, જે ભારતીય મહિલાઓમાં સૌથી સામાન્ય કેન્સરમાંનું એક છે."
+      }
+    },
+    {
+      "category": "Personalities",
+      "question": "Lachit Divas, observed in Assam on 24 November, honours the Ahom general Lachit Borphukan. In which battle of 1671 did he defeat the Mughal army?",
+      "options": ["Battle of Saraighat", "Battle of Itakhuli", "Battle of Tukaroi", "Battle of Talikota"],
+      "answer": 0,
+      "explanation": "Lachit Borphukan, born on 24 November 1622, led the Ahom forces to victory over a much larger Mughal army in the naval Battle of Saraighat on the Brahmaputra near Guwahati in 1671. The victory stopped Mughal expansion into the Brahmaputra valley. He was the son of Momai Tamuli Borbarua, an officer of Ahom king Pratap Singha. The Ahom kingdom was founded in 1228 by the Tai prince Sukaphaa.",
+      "gu": {
+        "question": "24 નવેમ્બરે આસામમાં ઉજવાતો લાચિત દિવસ અહોમ સેનાપતિ લાચિત બરફૂકનનું સન્માન કરે છે. 1671માં કયા યુદ્ધમાં તેમણે મુઘલ સેનાને હરાવી હતી?",
+        "options": ["સરાઈઘાટનું યુદ્ધ", "ઇટાખુલીનું યુદ્ધ", "તુકારોઈનું યુદ્ધ", "તાલિકોટાનું યુદ્ધ"],
+        "explanation": "24 નવેમ્બર 1622ના રોજ જન્મેલા લાચિત બરફૂકને 1671માં ગુવાહાટી નજીક બ્રહ્મપુત્ર નદી પર લડાયેલા સરાઈઘાટના નૌકા યુદ્ધમાં ઘણી મોટી મુઘલ સેના સામે અહોમ સેનાને વિજય અપાવ્યો. આ વિજયથી બ્રહ્મપુત્ર ખીણમાં મુઘલ વિસ્તરણ અટક્યું. તેઓ અહોમ રાજા પ્રતાપ સિંહના અધિકારી મોમાઈ તામુલી બરબરુઆના પુત્ર હતા. અહોમ રાજ્યની સ્થાપના 1228માં તાઈ રાજકુમાર સુકાફાએ કરી હતી."
+      }
+    },
+    {
+      "category": "Important Days",
+      "question": "Guru Nanak Jayanti (Prakash Parv) was celebrated on 24 November 2026, the full moon of Kartik. Guru Nanak Dev Ji was born in 1469 at Rai Bhoi Ki Talwandi. What is this place called today?",
+      "options": ["Amritsar", "Nankana Sahib", "Kartarpur", "Anandpur Sahib"],
+      "answer": 1,
+      "explanation": "Talwandi is now Nankana Sahib in Punjab province of Pakistan. Guru Nanak, the founder of Sikhism and the first of the ten Sikh Gurus, was the son of Mehta Kalu and Mata Tripta. His three core teachings are Naam Japna (remembering God's name), Kirat Karni (honest work) and Vand Chakna (sharing with others). He spent his last years at Kartarpur, on the banks of the Ravi, where he died in 1539.",
+      "gu": {
+        "question": "ગુરુ નાનક જયંતી (પ્રકાશ પર્વ) 24 નવેમ્બર 2026ના રોજ કાર્તિક પૂર્ણિમાએ ઉજવાઈ. ગુરુ નાનક દેવજીનો જન્મ 1469માં રાય ભોઈ કી તલવંડીમાં થયો હતો. આજે આ સ્થળ કયા નામે ઓળખાય છે?",
+        "options": ["અમૃતસર", "નનકાના સાહિબ", "કરતારપુર", "આનંદપુર સાહિબ"],
+        "explanation": "તલવંડી આજે પાકિસ્તાનના પંજાબ પ્રાંતમાં આવેલું નનકાના સાહિબ છે. શીખ ધર્મના સ્થાપક અને દસ શીખ ગુરુઓમાંના પ્રથમ ગુરુ નાનક મહેતા કાલુ અને માતા તૃપ્તાના પુત્ર હતા. તેમના ત્રણ મુખ્ય ઉપદેશ છે: નામ જપના (ઈશ્વરના નામનું સ્મરણ), કિરત કરની (પ્રામાણિક શ્રમ) અને વંડ છકના (બીજાઓ સાથે વહેંચવું). તેમણે અંતિમ વર્ષો રાવી નદીના કિનારે કરતારપુરમાં વિતાવ્યાં, જ્યાં 1539માં તેમનું અવસાન થયું."
+      }
+    }
+  ],
+  "sources": [
+    { "name": "SSBCrack Exams: Current Affairs 24 November 2026", "url": "https://www.ssbcrackexams.com/current-affairs-24-november-2026/" },
+    { "name": "C4S Courses: Daily Current Affairs 24 November 2026", "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-25-november-2026/" },
+    { "name": "Bankersadda: Daily Current Affairs 25th November 2026", "url": "https://www.bankersadda.com/daily-current-affairs-and-gk-updates-25th-november-2026/" },
+    { "name": "ThePrint: India test-fires JWALA MK-1 anti-drone missile", "url": "https://theprint.in/defence/india-successfully-test-fires-jwala-mk-1-small-cost-effective-smart-anti-drone-missile-from-pvt-sector/3106401/" }
+  ]
+}

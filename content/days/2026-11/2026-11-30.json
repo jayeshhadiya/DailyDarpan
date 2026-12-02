@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-30",
+  "questions": [
+    {
+      "category": "Economy",
+      "question": "According to the quarterly estimates released by MoSPI on 30 November 2026, at what rate did India's real GDP grow in Q2 of FY 2026-27 (July–September 2026)?",
+      "options": ["7.2%", "7.8%", "7.9%", "8.1%"],
+      "answer": 2,
+      "explanation": "Real GDP grew 7.9% in July–September 2026, up from 7.8% in Q1 (April–June) and above the RBI's projection of 7.2%; growth in the same quarter a year earlier was 8.1%. Real GDP at constant (2022-23) prices stood at about ₹81.39 lakh crore, while nominal GDP rose 12.5% to about ₹89.84 lakh crore. Growth for the first half (April–September) of FY27 was also 7.9%. Quarterly GDP estimates are compiled by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation (MoSPI).",
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ MoSPI દ્વારા જાહેર કરાયેલા ત્રિમાસિક અંદાજ મુજબ નાણાકીય વર્ષ 2026-27ના બીજા ત્રિમાસિક (જુલાઈ–સપ્ટેમ્બર 2026)માં ભારતનો વાસ્તવિક GDP કયા દરે વધ્યો?",
+        "options": ["7.2%", "7.8%", "7.9%", "8.1%"],
+        "explanation": "જુલાઈ–સપ્ટેમ્બર 2026માં વાસ્તવિક GDP 7.9% વધ્યો, જે પ્રથમ ત્રિમાસિક (એપ્રિલ–જૂન)ના 7.8% કરતાં વધુ અને RBIના 7.2%ના અંદાજ કરતાં ઊંચો છે; ગયા વર્ષના સમાન ત્રિમાસિકમાં વૃદ્ધિ 8.1% હતી. સ્થિર (2022-23) ભાવે વાસ્તવિક GDP આશરે ₹81.39 લાખ કરોડ રહ્યો, જ્યારે નોમિનલ GDP 12.5% વધીને આશરે ₹89.84 લાખ કરોડ થયો. FY27ના પ્રથમ છ માસિક (એપ્રિલ–સપ્ટેમ્બર)માં પણ વૃદ્ધિ 7.9% રહી. ત્રિમાસિક GDP અંદાજ આંકડાશાસ્ત્ર અને કાર્યક્રમ અમલીકરણ મંત્રાલય (MoSPI) હેઠળની રાષ્ટ્રીય આંકડા કચેરી (NSO) તૈયાર કરે છે."
+      }
+    },
+    {
+      "category": "Economy",
+      "question": "As per the quick estimates released by the NSO on 30 November 2026, by how much did India's Index of Industrial Production (IIP) grow in October 2026?",
+      "options": ["13.2%", "6.7%", "14.3%", "8.8%"],
+      "answer": 0,
+      "explanation": "Industrial output grew 13.2% year-on-year in October 2026, more than doubling from 6.7% in September and far above economists' forecasts of about 8.8%. Manufacturing grew 14.3%, and all 23 two-digit manufacturing industry groups showed positive growth, while mining and quarrying fell 0.6%. A low base helped, since IIP had contracted in October 2025. The IIP measures the short-term change in the volume of industrial production; its new series uses 2022-23 as the base year.",
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ NSO દ્વારા જાહેર કરાયેલા ઝડપી અંદાજ મુજબ ઓક્ટોબર 2026માં ભારતનો ઔદ્યોગિક ઉત્પાદન સૂચકાંક (IIP) કેટલો વધ્યો?",
+        "options": ["13.2%", "6.7%", "14.3%", "8.8%"],
+        "explanation": "ઓક્ટોબર 2026માં ઔદ્યોગિક ઉત્પાદન વાર્ષિક ધોરણે 13.2% વધ્યું, જે સપ્ટેમ્બરના 6.7% કરતાં બમણાથી વધુ અને અર્થશાસ્ત્રીઓના આશરે 8.8%ના અંદાજ કરતાં ઘણું ઊંચું છે. ઉત્પાદન (મેન્યુફેક્ચરિંગ) ક્ષેત્ર 14.3% વધ્યું અને તેના તમામ 23 બે-અંકી ઉદ્યોગ જૂથોમાં હકારાત્મક વૃદ્ધિ નોંધાઈ, જ્યારે ખાણકામમાં 0.6%નો ઘટાડો થયો. ઓક્ટોબર 2025માં IIP ઘટ્યો હોવાથી નીચા આધારનો પણ લાભ મળ્યો. IIP ઔદ્યોગિક ઉત્પાદનના જથ્થામાં ટૂંકા ગાળાના ફેરફારને માપે છે; તેની નવી શ્રેણીનું આધાર વર્ષ 2022-23 છે."
+      }
+    },
+    {
+      "category": "Important Days",
+      "question": "Which United Nations observance falls on 30 November every year?",
+      "options": ["World AIDS Day", "International Day of Solidarity with the Palestinian People", "National Pollution Control Day", "Day of Remembrance for All Victims of Chemical Warfare"],
+      "answer": 3,
+      "explanation": "The Day of Remembrance for All Victims of Chemical Warfare honours victims and reaffirms the commitment to eliminate chemical weapons. It was created in 2005 by the 10th Conference of States Parties to the Chemical Weapons Convention (CWC) and was first marked on 29 April; a 2015 decision moved it to 30 November from 2016. 29 April, the date the CWC entered into force in 1997, remains OPCW Day. The Organisation for the Prohibition of Chemical Weapons (OPCW), based in The Hague, implements the CWC and won the Nobel Peace Prize in 2013.",
+      "gu": {
+        "question": "દર વર્ષે 30 નવેમ્બરે સંયુક્ત રાષ્ટ્રનો કયો દિવસ ઉજવાય છે?",
+        "options": ["વિશ્વ એઇડ્સ દિવસ", "પેલેસ્ટિનિયન લોકો સાથે એકતાનો આંતરરાષ્ટ્રીય દિવસ", "રાષ્ટ્રીય પ્રદૂષણ નિયંત્રણ દિવસ", "રાસાયણિક યુદ્ધના તમામ પીડિતોની સ્મૃતિનો દિવસ"],
+        "explanation": "રાસાયણિક યુદ્ધના તમામ પીડિતોની સ્મૃતિનો દિવસ પીડિતોને શ્રદ્ધાંજલિ આપવા અને રાસાયણિક શસ્ત્રો નાબૂદ કરવાની પ્રતિબદ્ધતા દોહરાવવા માટે ઉજવાય છે. 2005માં રાસાયણિક શસ્ત્ર સંમેલન (CWC)ના સભ્ય દેશોની 10મી પરિષદે તેની સ્થાપના કરી હતી અને શરૂઆતમાં તે 29 એપ્રિલે ઉજવાતો; 2015ના નિર્ણયથી 2016થી તેને 30 નવેમ્બરે ખસેડવામાં આવ્યો. 1997માં CWC અમલમાં આવ્યું તે તારીખ 29 એપ્રિલ OPCW દિવસ તરીકે ચાલુ છે. ધ હેગ સ્થિત રાસાયણિક શસ્ત્ર પ્રતિબંધ સંગઠન (OPCW) CWCનો અમલ કરાવે છે અને તેને 2013માં નોબેલ શાંતિ પુરસ્કાર મળ્યો હતો."
+      }
+    },
+    {
+      "category": "States",
+      "question": "Senior IAS officer Manisha Patankar-Mhaiskar took over as Chief Secretary on 30 November 2026, becoming only the second woman to hold the post in which state?",
+      "options": ["Karnataka", "Maharashtra", "Gujarat", "Madhya Pradesh"],
+      "answer": 1,
+      "explanation": "Manisha Mhaiskar, a 1992-batch IAS officer, succeeded Rajesh Aggarwal, who retired on 30 November 2026, as Maharashtra's Chief Secretary; her tenure runs until March 2029. She will also keep additional charge of the Home Department, where she was Additional Chief Secretary. The first woman Chief Secretary of Maharashtra was Sujata Saunik (2024–25). The Chief Secretary is the senior-most civil servant of a state and heads the state secretariat.",
+      "gu": {
+        "question": "વરિષ્ઠ IAS અધિકારી મનીષા પાટણકર-મ્હૈસકરે 30 નવેમ્બર 2026ના રોજ મુખ્ય સચિવનો પદભાર સંભાળ્યો અને આ પદ સંભાળનાર બીજા મહિલા બન્યાં. આ કયું રાજ્ય છે?",
+        "options": ["કર્ણાટક", "મહારાષ્ટ્ર", "ગુજરાત", "મધ્ય પ્રદેશ"],
+        "explanation": "1992 બેચનાં IAS અધિકારી મનીષા મ્હૈસકરે 30 નવેમ્બર 2026ના રોજ નિવૃત્ત થયેલા રાજેશ અગ્રવાલનું સ્થાન મહારાષ્ટ્રના મુખ્ય સચિવ તરીકે લીધું; તેમનો કાર્યકાળ માર્ચ 2029 સુધી છે. તેઓ ગૃહ વિભાગનો વધારાનો હવાલો પણ સંભાળશે, જ્યાં તેઓ અધિક મુખ્ય સચિવ હતાં. મહારાષ્ટ્રનાં પ્રથમ મહિલા મુખ્ય સચિવ સુજાતા સૌનિક (2024–25) હતાં. મુખ્ય સચિવ રાજ્યના સૌથી વરિષ્ઠ સનદી અધિકારી હોય છે અને રાજ્ય સચિવાલયના વડા હોય છે."
+      }
+    },
+    {
+      "category": "Agriculture",
+      "question": "ICAR-Central Marine Fisheries Research Institute (CMFRI), which secured a patent for an offshore seaweed-farming technology in November 2026, is headquartered in which city?",
+      "options": ["Visakhapatnam", "Chennai", "Kochi", "Mumbai"],
+      "answer": 2,
+      "explanation": "ICAR-CMFRI is headquartered in Kochi, Kerala. Its patented system uses high-density polyethylene (HDPE) floating rafts fitted with tube nets, arranged in parallel rows, to grow seaweed in deeper coastal waters of 10–15 metres. CMFRI estimates that a cluster of 100 rafts can yield about 100 tonnes of biomass and about ₹8 lakh in net annual returns; around 210 rafts have been deployed along the north Andhra coast. CMFRI was set up in 1947 and works under the Indian Council of Agricultural Research (ICAR).",
+      "gu": {
+        "question": "નવેમ્બર 2026માં દરિયામાં સીવીડ (દરિયાઈ શેવાળ) ઉછેરની ટેકનોલોજી માટે પેટન્ટ મેળવનાર ICAR-સેન્ટ્રલ મરીન ફિશરીઝ રિસર્ચ ઇન્સ્ટિટ્યૂટ (CMFRI)નું મુખ્યાલય કયા શહેરમાં છે?",
+        "options": ["વિશાખાપટ્ટનમ", "ચેન્નઈ", "કોચી", "મુંબઈ"],
+        "explanation": "ICAR-CMFRIનું મુખ્યાલય કેરળના કોચીમાં છે. તેની પેટન્ટ પ્રણાલીમાં ટ્યુબ નેટ લગાવેલા હાઇ-ડેન્સિટી પોલિઇથિલીન (HDPE)ના તરતા તરાપા સમાંતર હરોળમાં ગોઠવીને 10–15 મીટર ઊંડા દરિયાકાંઠાના પાણીમાં સીવીડ ઉગાડવામાં આવે છે. CMFRIના અંદાજ મુજબ 100 તરાપાના સમૂહમાંથી આશરે 100 ટન બાયોમાસ અને વાર્ષિક આશરે ₹8 લાખની ચોખ્ખી આવક મળી શકે છે; ઉત્તર આંધ્રના દરિયાકાંઠે આશરે 210 તરાપા ગોઠવાયા છે. CMFRIની સ્થાપના 1947માં થઈ હતી અને તે ભારતીય કૃષિ સંશોધન પરિષદ (ICAR) હેઠળ કાર્ય કરે છે."
+      }
+    },
+    {
+      "category": "Sports",
+      "question": "Who won the Formula 1 Qatar Grand Prix 2026, held on 29 November at the Lusail International Circuit?",
+      "options": ["Kimi Antonelli", "George Russell", "Oscar Piastri", "Max Verstappen"],
+      "answer": 0,
+      "explanation": "Mercedes' 20-year-old Italian driver Kimi Antonelli won the 22nd and penultimate round of the season, his 10th win of 2026. He finished 31.476 seconds ahead of team-mate George Russell, whose car was hit by debris damage, while Oscar Piastri (McLaren) was third, Max Verstappen fourth and Lando Norris fifth. It was Mercedes' fourth one-two finish of the season. The season ends with the Abu Dhabi Grand Prix at Yas Marina on 6 December 2026.",
+      "gu": {
+        "question": "29 નવેમ્બરે લુસેલ ઇન્ટરનેશનલ સર્કિટ ખાતે યોજાયેલી ફોર્મ્યુલા 1 કતાર ગ્રાં પ્રી 2026 કોણે જીતી?",
+        "options": ["કિમી એન્ટોનેલી", "જ્યોર્જ રસેલ", "ઓસ્કર પિયાસ્ટ્રી", "મેક્સ વર્સ્ટાપેન"],
+        "explanation": "મર્સિડીઝના 20 વર્ષીય ઇટાલિયન ડ્રાઇવર કિમી એન્ટોનેલીએ સિઝનનો 22મો અને અંતિમ પહેલાંનો રાઉન્ડ જીત્યો, જે 2026માં તેમની 10મી જીત છે. તેઓ ટીમ-સાથી જ્યોર્જ રસેલથી 31.476 સેકન્ડ આગળ રહ્યા, જેમની કારને કાટમાળથી નુકસાન થયું હતું; ઓસ્કર પિયાસ્ટ્રી (મેકલેરેન) ત્રીજા, મેક્સ વર્સ્ટાપેન ચોથા અને લેન્ડો નોરિસ પાંચમા રહ્યા. આ સિઝનમાં મર્સિડીઝનું આ ચોથું વન-ટુ ફિનિશ હતું. સિઝનનો અંત 6 ડિસેમ્બર 2026ના રોજ યાસ મરીના ખાતે અબુ ધાબી ગ્રાં પ્રી સાથે થશે."
+      }
+    },
+    {
+      "category": "Science & Tech",
+      "question": "According to the Ericsson Mobility Report released on 30 November 2026, India's 5G subscriptions are projected to reach how many by 2032?",
+      "options": ["570 million", "850 million", "1.4 billion", "1.2 billion"],
+      "answer": 3,
+      "explanation": "The report projects India's 5G subscriptions to roughly double from about 570 million in 2026 to 1.2 billion by 2032, when 5G would make up about 85% of all mobile subscriptions, up from about 44% now. Average monthly data use per smartphone in India is expected to rise from 41 GB to 77 GB by 2032. Globally, 5G subscriptions are forecast to reach 6.6 billion by the end of 2032. Ericsson is a Swedish telecom equipment company headquartered in Stockholm.",
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ જાહેર થયેલા એરિક્સન મોબિલિટી રિપોર્ટ મુજબ 2032 સુધીમાં ભારતમાં 5G સબ્સ્ક્રિપ્શન કેટલાં થવાનો અંદાજ છે?",
+        "options": ["57 કરોડ", "85 કરોડ", "1.4 અબજ", "1.2 અબજ"],
+        "explanation": "રિપોર્ટ મુજબ ભારતમાં 5G સબ્સ્ક્રિપ્શન 2026ના આશરે 57 કરોડથી લગભગ બમણાં થઈને 2032 સુધીમાં 1.2 અબજ થશે; ત્યારે કુલ મોબાઇલ સબ્સ્ક્રિપ્શનમાં 5Gનો હિસ્સો હાલના આશરે 44%થી વધીને લગભગ 85% થશે. ભારતમાં સ્માર્ટફોન દીઠ સરેરાશ માસિક ડેટા વપરાશ 41 GBથી વધીને 2032 સુધીમાં 77 GB થવાની ધારણા છે. વિશ્વભરમાં 2032ના અંત સુધીમાં 5G સબ્સ્ક્રિપ્શન 6.6 અબજ થવાનો અંદાજ છે. એરિક્સન સ્ટોકહોમ સ્થિત સ્વીડિશ ટેલિકોમ ઉપકરણ કંપની છે."
+      }
+    },
+    {
+      "category": "International",
+      "question": "Which party won the most seats in Spain's snap general election held on 29 November 2026, ending Pedro Sánchez's tenure as Prime Minister?",
+      "options": ["Spanish Socialist Workers' Party (PSOE)", "Partido Popular (PP)", "Vox", "Sumar"],
+      "answer": 1,
+      "explanation": "The conservative Partido Popular (PP), led by Alberto Núñez Feijóo, emerged as the largest party, and together with the far-right Vox it crossed the 176-seat majority mark in the 350-member Congress of Deputies. Pedro Sánchez's PSOE came second, and Feijóo is set to become Spain's next Prime Minister. Spain is a parliamentary monarchy with King Felipe VI as head of state; its capital is Madrid and its currency is the euro.",
+      "gu": {
+        "question": "29 નવેમ્બર 2026ના રોજ યોજાયેલી સ્પેનની વહેલી સામાન્ય ચૂંટણીમાં કયા પક્ષે સૌથી વધુ બેઠકો જીતી, જેનાથી પેડ્રો સાંચેઝના વડાપ્રધાન તરીકેના કાર્યકાળનો અંત આવ્યો?",
+        "options": ["સ્પેનિશ સોશ્યલિસ્ટ વર્કર્સ પાર્ટી (PSOE)", "પાર્ટિડો પોપ્યુલર (PP)", "વોક્સ", "સુમાર"],
+        "explanation": "આલ્બર્ટો નુનેઝ ફેઇજૂના નેતૃત્વ હેઠળનો રૂઢિચુસ્ત પાર્ટિડો પોપ્યુલર (PP) સૌથી મોટો પક્ષ બન્યો અને અતિ-જમણેરી વોક્સ સાથે મળીને 350 સભ્યોની કોંગ્રેસ ઑફ ડેપ્યુટીઝમાં 176 બેઠકોની બહુમતી પાર કરી. પેડ્રો સાંચેઝનો PSOE બીજા ક્રમે રહ્યો, અને ફેઇજૂ સ્પેનના આગામી વડાપ્રધાન બનવાના છે. સ્પેન સંસદીય રાજાશાહી છે, જેના રાજ્યના વડા રાજા ફેલિપે છઠ્ઠા છે; તેની રાજધાની મેડ્રિડ અને ચલણ યુરો છે."
+      }
+    },
+    {
+      "category": "Science & Tech",
+      "question": "A new DNA-based PCR test to confirm HIV-2 infection, reported on 30 November 2026, was developed by ICMR-NITVAR. In which city is this institute located?",
+      "options": ["Chennai", "New Delhi", "Pune", "Kolkata"],
+      "answer": 2,
+      "explanation": "ICMR's National Institute of Translational Virology and AIDS Research (NITVAR) is in Pune. The test detects the HIV-2 proviral genome in whole-blood cells and shows no cross-reactivity with HIV-1, making it useful for suspected HIV-2 or dual HIV-1/HIV-2 infections where existing results are inconclusive. Its technology has been transferred to two Indian biotech companies. HIV-2 is less common than HIV-1 and is found mostly in West Africa. The Indian Council of Medical Research (ICMR), headquartered in New Delhi, began in 1911 as the Indian Research Fund Association.",
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ નોંધાયેલી, HIV-2 ચેપની પુષ્ટિ માટેની નવી DNA આધારિત PCR ટેસ્ટ ICMR-NITVARએ વિકસાવી છે. આ સંસ્થા કયા શહેરમાં આવેલી છે?",
+        "options": ["ચેન્નઈ", "નવી દિલ્હી", "પુણે", "કોલકાતા"],
+        "explanation": "ICMRની નેશનલ ઇન્સ્ટિટ્યૂટ ઑફ ટ્રાન્સલેશનલ વાયરોલોજી એન્ડ એઇડ્સ રિસર્ચ (NITVAR) પુણેમાં છે. આ ટેસ્ટ આખા લોહીના કોષોમાં HIV-2ના પ્રોવાયરલ જીનોમને શોધે છે અને HIV-1 સાથે ક્રોસ-રિએક્ટ કરતી નથી, તેથી હાલનાં પરિણામો અનિર્ણિત હોય ત્યારે શંકાસ્પદ HIV-2 અથવા HIV-1/HIV-2ના બેવડા ચેપમાં ઉપયોગી છે. તેની ટેકનોલોજી બે ભારતીય બાયોટેક કંપનીઓને સોંપાઈ છે. HIV-2 એ HIV-1 કરતાં ઓછો સામાન્ય છે અને મુખ્યત્વે પશ્ચિમ આફ્રિકામાં જોવા મળે છે. નવી દિલ્હી સ્થિત ભારતીય તબીબી સંશોધન પરિષદ (ICMR)ની શરૂઆત 1911માં ઇન્ડિયન રિસર્ચ ફંડ એસોસિએશન તરીકે થઈ હતી."
+      }
+    },
+    {
+      "category": "Economy",
+      "question": "The RBI's half-yearly Payment Systems Report released on 30 November 2026 outlined a 'born-digital' e-cheque. In which RBI vision document was the e-cheque first proposed?",
+      "options": ["Payments Vision 2028", "Payments Vision 2025", "Digital India Vision 2030", "Viksit Bharat @2047"],
+      "answer": 0,
+      "explanation": "The e-cheque, proposed under the RBI's Payments Vision 2028, would be issued digitally from the start, unlike the Cheque Truncation System (CTS), which only digitises paper cheques. It would work as a deferred pull payment that the beneficiary claims within a set time window, aiming at better fraud prevention and lower clearing costs. The report noted that UPI handled about 87% of payment transactions by volume in H1 2026 but under 10% by value, while cheques still moved about ₹38 lakh crore. Payment systems in India are regulated under the Payment and Settlement Systems Act, 2007.",
+      "gu": {
+        "question": "30 નવેમ્બર 2026ના રોજ જાહેર થયેલા RBIના છ માસિક પેમેન્ટ સિસ્ટમ્સ રિપોર્ટમાં 'શરૂઆતથી જ ડિજિટલ' ઈ-ચેકની રૂપરેખા અપાઈ. ઈ-ચેકનો પ્રસ્તાવ સૌપ્રથમ RBIના કયા વિઝન દસ્તાવેજમાં મુકાયો હતો?",
+        "options": ["પેમેન્ટ્સ વિઝન 2028", "પેમેન્ટ્સ વિઝન 2025", "ડિજિટલ ઇન્ડિયા વિઝન 2030", "વિકસિત ભારત @2047"],
+        "explanation": "RBIના પેમેન્ટ્સ વિઝન 2028 હેઠળ પ્રસ્તાવિત ઈ-ચેક શરૂઆતથી જ ડિજિટલ રીતે જારી થશે, જ્યારે ચેક ટ્રંકેશન સિસ્ટમ (CTS) ફક્ત કાગળના ચેકને ડિજિટલ બનાવે છે. તે વિલંબિત 'પુલ' ચુકવણી તરીકે કામ કરશે, જેમાં લાભાર્થી નિર્ધારિત સમયમર્યાદામાં રકમ મેળવશે; તેનો હેતુ છેતરપિંડી અટકાવવી અને ક્લિયરિંગ ખર્ચ ઘટાડવાનો છે. રિપોર્ટ મુજબ 2026ના પ્રથમ છ મહિનામાં સંખ્યાની દૃષ્ટિએ આશરે 87% વ્યવહારો UPI દ્વારા થયા, પરંતુ મૂલ્યમાં તેનો હિસ્સો 10%થી ઓછો હતો, જ્યારે ચેક દ્વારા હજુ પણ આશરે ₹38 લાખ કરોડની લેવડદેવડ થઈ. ભારતમાં પેમેન્ટ સિસ્ટમ્સ પેમેન્ટ એન્ડ સેટલમેન્ટ સિસ્ટમ્સ એક્ટ, 2007 હેઠળ નિયંત્રિત થાય છે."
+      }
+    }
+  ],
+  "sources": [
+    { "name": "AffairsCloud: Current Affairs 1 December 2026", "url": "https://affairscloud.com/current-affairs-1-december-2026/" },
+    { "name": "C4S Courses: Daily Current Affairs 01 December 2026", "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-01-december-2026/" },
+    { "name": "BankExamsToday: Current Affairs One-Liner 1st & 2nd December 2026", "url": "https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-1st-2nd.html" },
+    { "name": "Deccan Chronicle: India's GDP growth accelerates to 7.9% in Q2 FY27", "url": "https://www.deccanchronicle.com/business/indias-gdp-growth-accelerates-to-79-in-q2-fy27-beating-rbi-forecast-despite-el-nio-and-west-asia-crisis-2009450" }
+  ]
+}
