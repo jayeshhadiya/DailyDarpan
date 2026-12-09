@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-04",
+  "questions": [
+    {
+      "category": "Economy",
+      "question": "On 4 December 2026, the RBI's Monetary Policy Committee raised the policy repo rate by 50 basis points. What is the new repo rate?",
+      "options": ["5.75%", "6.00%", "6.25%", "5.50%"],
+      "answer": 1,
+      "explanation": "The MPC, chaired by Governor Sanjay Malhotra, met on 2–4 December 2026 and raised the repo rate by 50 bps from 5.50% to 6.00% by a 5–1 vote; Dr Nagesh Kumar voted for a 25 bps hike. The SDF rate now stands at 5.75% and the MSF rate and Bank Rate at 6.25%, with the stance kept at 'calibrated tightening'. The RBI projected FY 2026-27 CPI inflation at 5.3% and real GDP growth at 7.5%. The six-member MPC was set up under the amended RBI Act, 1934; the RBI was established on 1 April 1935 and is headquartered in Mumbai.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ RBIની મોનેટરી પોલિસી કમિટીએ પોલિસી રેપો રેટમાં 50 બેસિસ પોઈન્ટનો વધારો કર્યો. નવો રેપો રેટ કેટલો છે?",
+        "options": ["5.75%", "6.00%", "6.25%", "5.50%"],
+        "explanation": "ગવર્નર સંજય મલ્હોત્રાની અધ્યક્ષતામાં MPCની બેઠક 2–4 ડિસેમ્બર 2026 દરમિયાન યોજાઈ અને 5–1 મતથી રેપો રેટ 5.50%થી 50 bps વધારીને 6.00% કરવામાં આવ્યો; ડૉ. નાગેશ કુમારે 25 bpsના વધારાની તરફેણમાં મત આપ્યો. હવે SDF દર 5.75% અને MSF દર તથા બેંક રેટ 6.25% છે, જ્યારે નીતિગત વલણ 'કેલિબ્રેટેડ ટાઈટનિંગ' જાળવી રખાયું. RBIએ નાણાકીય વર્ષ 2026-27 માટે CPI મોંઘવારી 5.3% અને વાસ્તવિક GDP વૃદ્ધિ 7.5% રહેવાનો અંદાજ મૂક્યો. છ સભ્યોની MPC સુધારેલા RBI અધિનિયમ, 1934 હેઠળ રચાઈ છે; RBIની સ્થાપના 1 એપ્રિલ 1935ના રોજ થઈ હતી અને તેનું મુખ્યાલય મુંબઈમાં છે."
+      }
+    },
+    {
+      "category": "Science & Tech",
+      "question": "On 4 December 2026, the government announced that ISRO's navigation satellite NVS-03 had become operational, restoring NavIC's standalone positioning with four satellites. Which rocket launched NVS-03 on 30 October 2026?",
+      "options": ["PSLV-C62", "LVM3-M7", "GSLV-F18", "SSLV-D4"],
+      "answer": 2,
+      "explanation": "Union Minister of State Jitendra Singh announced on 4 December 2026 that NVS-03 had completed in-orbit tests and entered service on 3 December, restoring Position, Navigation and Timing (PNT) services with four operational satellites. NavIC had dropped to three satellites after IRNSS-1F completed its life. NVS-03, the third of ISRO's five-satellite next-generation NVS series, was launched on GSLV-F18 from Satish Dhawan Space Centre, Sriharikota; NVS-04 and NVS-05 are under development. NavIC (Navigation with Indian Constellation, formerly IRNSS) covers India and about 1,500 km beyond its borders.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ સરકારે જાહેર કર્યું કે ISROનો નેવિગેશન ઉપગ્રહ NVS-03 કાર્યરત થયો છે, જેનાથી ચાર ઉપગ્રહો સાથે NavICની સ્વતંત્ર પોઝિશનિંગ સેવા ફરી શરૂ થઈ. 30 ઓક્ટોબર 2026ના રોજ NVS-03 કયા રોકેટ દ્વારા પ્રક્ષેપિત કરાયો હતો?",
+        "options": ["PSLV-C62", "LVM3-M7", "GSLV-F18", "SSLV-D4"],
+        "explanation": "કેન્દ્રીય રાજ્યમંત્રી જિતેન્દ્ર સિંહે 4 ડિસેમ્બર 2026ના રોજ જાહેર કર્યું કે NVS-03એ ભ્રમણકક્ષામાંના તમામ પરીક્ષણો પૂર્ણ કર્યા છે અને 3 ડિસેમ્બરથી સેવામાં આવ્યો છે, જેથી ચાર કાર્યરત ઉપગ્રહો સાથે પોઝિશન, નેવિગેશન અને ટાઈમિંગ (PNT) સેવાઓ પુનઃસ્થાપિત થઈ. IRNSS-1Fનું આયુષ્ય પૂરું થતાં NavIC પાસે ત્રણ જ ઉપગ્રહ બચ્યા હતા. ISROની પાંચ ઉપગ્રહોની નવી પેઢીની NVS શ્રેણીનો ત્રીજો ઉપગ્રહ NVS-03 શ્રીહરિકોટાના સતીશ ધવન અંતરિક્ષ કેન્દ્રથી GSLV-F18 દ્વારા છોડાયો હતો; NVS-04 અને NVS-05 વિકાસ હેઠળ છે. NavIC (અગાઉનું IRNSS) ભારત અને તેની સરહદથી આશરે 1,500 કિમી સુધીના વિસ્તારને આવરી લે છે."
+      }
+    },
+    {
+      "category": "Important Days",
+      "question": "What was the theme of Indian Navy Day 2026, observed on 4 December 2026 to mark the 55th anniversary of Operation Trident?",
+      "options": ["Surakshit Sagar, Samriddh Bharat", "Sagar Mein Samman", "Mission-Ready, Combat-Ready", "Aatmanirbhar Nausena, Viksit Bharat"],
+      "answer": 0,
+      "explanation": "Navy Day 2026 was observed under the theme 'Surakshit Sagar, Samriddh Bharat – Indian Navy: Strengthening National Growth'. For the first time, Navy Day Ceremonial Divisions were held at the newly built Nausena Bhawan in New Delhi, reviewed by Chief of the Naval Staff Admiral Krishna Swaminathan; an operational demonstration was held at Kochi on 3 December and a Beating Retreat at the Gateway of India, Mumbai. Navy Day commemorates Operation Trident, the missile-boat strike on Karachi harbour on 4–5 December 1971 during the India–Pakistan war. The Navy's motto is 'Sham No Varunah'.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ ઓપરેશન ટ્રાઈડેન્ટની 55મી વર્ષગાંઠ નિમિત્તે ઉજવાયેલા ભારતીય નૌસેના દિવસ 2026ની થીમ શું હતી?",
+        "options": ["સુરક્ષિત સાગર, સમૃદ્ધ ભારત", "સાગર મેં સન્માન", "મિશન-રેડી, કોમ્બેટ-રેડી", "આત્મનિર્ભર નૌસેના, વિકસિત ભારત"],
+        "explanation": "નૌસેના દિવસ 2026 'સુરક્ષિત સાગર, સમૃદ્ધ ભારત – ભારતીય નૌસેના: રાષ્ટ્રીય વિકાસને મજબૂત બનાવતી' થીમ હેઠળ ઉજવાયો. પ્રથમ વખત નૌસેના દિવસની સેરેમોનિયલ ડિવિઝન્સ નવી દિલ્હીના નવા બનેલા નૌસેના ભવન ખાતે યોજાઈ, જેનું નિરીક્ષણ નૌસેના પ્રમુખ એડમિરલ કૃષ્ણ સ્વામીનાથને કર્યું; 3 ડિસેમ્બરે કોચીમાં ઓપરેશનલ ડેમોન્સ્ટ્રેશન અને મુંબઈના ગેટવે ઓફ ઈન્ડિયા ખાતે બીટિંગ રીટ્રીટ યોજાઈ. નૌસેના દિવસ 1971ના ભારત–પાકિસ્તાન યુદ્ધ દરમિયાન 4–5 ડિસેમ્બરે કરાચી બંદર પર મિસાઈલ બોટ દ્વારા કરાયેલા હુમલા 'ઓપરેશન ટ્રાઈડેન્ટ'ની યાદમાં ઉજવાય છે. નૌસેનાનું સૂત્ર 'શં નો વરુણઃ' છે."
+      }
+    },
+    {
+      "category": "Sports",
+      "question": "Suruchi Inder Singh won a bronze medal at the ISSF World Cup Final in Rome on 4 December 2026. In which event did she win it?",
+      "options": ["Women's 25m pistol", "Women's 10m air rifle", "Women's 50m rifle 3 positions", "Women's 10m air pistol"],
+      "answer": 3,
+      "explanation": "Suruchi Inder Singh shot 222.3 in the women's 10m air pistol final at the ISSF World Cup Final in Rome on 4 December 2026 to take bronze. Hungary's Veronika Major won gold with 243.5 and China's Yao Qianxun took silver with 241.9. Fellow Indians Esha Singh finished fourth and Sainyam seventh in the same final. The ISSF World Cup Final brings together the season's top-ranked shooters. The International Shooting Sport Federation (ISSF) is headquartered in Munich, Germany, while shooting in India is governed by the National Rifle Association of India (NRAI).",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ રોમમાં યોજાયેલી ISSF વર્લ્ડ કપ ફાઈનલમાં સુરુચિ ઈન્દર સિંહે કાંસ્ય ચંદ્રક જીત્યો. તેમણે કઈ સ્પર્ધામાં આ ચંદ્રક જીત્યો?",
+        "options": ["મહિલા 25 મીટર પિસ્તોલ", "મહિલા 10 મીટર એર રાઈફલ", "મહિલા 50 મીટર રાઈફલ 3 પોઝિશન્સ", "મહિલા 10 મીટર એર પિસ્તોલ"],
+        "explanation": "4 ડિસેમ્બર 2026ના રોજ રોમમાં ISSF વર્લ્ડ કપ ફાઈનલની મહિલા 10 મીટર એર પિસ્તોલ ફાઈનલમાં સુરુચિ ઈન્દર સિંહે 222.3 પોઈન્ટ સાથે કાંસ્ય ચંદ્રક મેળવ્યો. હંગેરીની વેરોનિકા મેજરે 243.5 સાથે સુવર્ણ અને ચીનની યાઓ ચિયાનશુને 241.9 સાથે રજત ચંદ્રક જીત્યો. આ જ ફાઈનલમાં ભારતની ઈશા સિંહ ચોથા અને સૈન્યમ સાતમા સ્થાને રહી. ISSF વર્લ્ડ કપ ફાઈનલમાં સિઝનના ટોચના ક્રમાંકિત શૂટરો ભાગ લે છે. ઈન્ટરનેશનલ શૂટિંગ સ્પોર્ટ ફેડરેશન (ISSF)નું મુખ્યાલય જર્મનીના મ્યુનિકમાં છે, જ્યારે ભારતમાં શૂટિંગનું સંચાલન નેશનલ રાઈફલ એસોસિએશન ઓફ ઈન્ડિયા (NRAI) કરે છે."
+      }
+    },
+    {
+      "category": "International",
+      "question": "On 4 December 2026, India held the second Joint Commission Meeting with which African country in New Delhi, where seven MoUs and agreements were signed?",
+      "options": ["Mozambique", "Angola", "Namibia", "Ghana"],
+      "answer": 1,
+      "explanation": "External Affairs Minister S. Jaishankar and Angola's Minister of External Relations Tete Antonio co-chaired the second India–Angola Joint Commission Meeting in New Delhi on 4 December 2026. The seven pacts cover air services, sustainable urban development, higher education and science, technology and innovation, technical and vocational education, tourism, and two broadcasting agreements between Prasar Bharati and Angola's National Radio and Public Television. Talks also covered trade, energy, mining, health, agriculture and space. Angola is a Portuguese-speaking country in south-western Africa; its capital is Luanda and its currency is the kwanza.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ ભારતે નવી દિલ્હીમાં કયા આફ્રિકન દેશ સાથે બીજી સંયુક્ત આયોગ બેઠક યોજી, જેમાં સાત MoU અને કરારો પર હસ્તાક્ષર થયા?",
+        "options": ["મોઝામ્બિક", "અંગોલા", "નામિબિયા", "ઘાના"],
+        "explanation": "વિદેશ મંત્રી એસ. જયશંકર અને અંગોલાના વિદેશ સંબંધો મંત્રી તેતે એન્ટોનિયોએ 4 ડિસેમ્બર 2026ના રોજ નવી દિલ્હીમાં બીજી ભારત–અંગોલા સંયુક્ત આયોગ બેઠકની સહ-અધ્યક્ષતા કરી. સાત કરારોમાં હવાઈ સેવાઓ, ટકાઉ શહેરી વિકાસ, ઉચ્ચ શિક્ષણ તથા વિજ્ઞાન-ટેકનોલોજી-નવીનતા, ટેકનિકલ અને વ્યાવસાયિક શિક્ષણ, પ્રવાસન તેમજ પ્રસાર ભારતી અને અંગોલાના નેશનલ રેડિયો તથા પબ્લિક ટેલિવિઝન વચ્ચેના બે પ્રસારણ કરારોનો સમાવેશ થાય છે. વાટાઘાટોમાં વેપાર, ઊર્જા, ખનન, આરોગ્ય, કૃષિ અને અવકાશ ક્ષેત્રની પણ ચર્ચા થઈ. અંગોલા દક્ષિણ-પશ્ચિમ આફ્રિકાનો પોર્ટુગીઝભાષી દેશ છે; તેની રાજધાની લુઆન્ડા અને ચલણ ક્વાન્ઝા છે."
+      }
+    },
+    {
+      "category": "Personalities",
+      "question": "On 4 December 2026, the Board of Trustees of the World Economic Forum (WEF) voted unanimously to offer the position of Chair to whom?",
+      "options": ["Kristalina Georgieva", "Ngozi Okonjo-Iweala", "Christine Lagarde", "Ursula von der Leyen"],
+      "answer": 2,
+      "explanation": "The WEF Board of Trustees voted unanimously on 4 December 2026 to offer the post of Chair to Christine Lagarde, the outgoing President of the European Central Bank (ECB), who said she plans to accept. She is expected to take charge in the second half of March 2027, subject to ECB ethics clearance. Co-Chairs Larry Fink (BlackRock) and André Hoffmann (Roche) will serve during the transition; they have led the Forum since founder Klaus Schwab stepped down in 2025. Lagarde, a former French finance minister, headed the IMF from 2011 to 2019. The WEF was founded in 1971 and is based in Geneva, Switzerland.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ વર્લ્ડ ઈકોનોમિક ફોરમ (WEF)ના બોર્ડ ઓફ ટ્રસ્ટીઝે સર્વાનુમતે કોને અધ્યક્ષ પદની ઓફર કરવાનો નિર્ણય લીધો?",
+        "options": ["ક્રિસ્ટાલિના જ્યોર્જિવા", "ન્ગોઝી ઓકોન્જો-ઈવેઆલા", "ક્રિસ્ટીન લગાર્ડ", "ઉર્સુલા વોન ડેર લેયેન"],
+        "explanation": "WEFના બોર્ડ ઓફ ટ્રસ્ટીઝે 4 ડિસેમ્બર 2026ના રોજ સર્વાનુમતે યુરોપિયન સેન્ટ્રલ બેંક (ECB)નાં વિદાય લેતાં પ્રમુખ ક્રિસ્ટીન લગાર્ડને અધ્યક્ષ પદની ઓફર કરી, જે સ્વીકારવાની તેમણે તૈયારી દર્શાવી. ECBની નૈતિકતા મંજૂરીને આધીન તેઓ માર્ચ 2027ના બીજા પખવાડિયામાં પદભાર સંભાળે તેવી અપેક્ષા છે. સંક્રમણ દરમિયાન સહ-અધ્યક્ષો લેરી ફિંક (BlackRock) અને આન્દ્રે હોફમેન (Roche) કાર્યરત રહેશે; સ્થાપક ક્લાઉસ શ્વાબ 2025માં પદ છોડ્યા બાદ તેઓ ફોરમનું નેતૃત્વ કરી રહ્યા છે. ફ્રાન્સનાં ભૂતપૂર્વ નાણામંત્રી લગાર્ડ 2011થી 2019 સુધી IMFનાં વડાં હતાં. WEFની સ્થાપના 1971માં થઈ હતી અને તેનું મુખ્યાલય સ્વિટ્ઝરલેન્ડના જિનીવામાં છે."
+      }
+    },
+    {
+      "category": "States",
+      "question": "On 4 December 2026, the Asian Development Bank (ADB) approved $524.88 million for two projects to improve rural roads and higher education in which state?",
+      "options": ["Karnataka", "Tamil Nadu", "Maharashtra", "Andhra Pradesh"],
+      "answer": 0,
+      "explanation": "ADB approved $524.88 million for Karnataka on 4 December 2026. The $341.33 million Karnataka Rural Roads Improvement Project will upgrade more than 5,000 km of rural roads across all 31 districts, aiming to halve travel time to markets, health centres and schools for about 500,000 residents. The $183.53 million Karnataka Higher Education Transformation Project will upgrade 53 government first grade colleges, turn 14 polytechnics into model polytechnics and set up 10 industry-linked centres of excellence, targeting a 20-percentage-point rise in graduate employment. ADB was founded in 1966, has 69 members and is headquartered in Manila, Philippines.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ એશિયન ડેવલપમેન્ટ બેંક (ADB)એ કયા રાજ્યમાં ગ્રામીણ રસ્તાઓ અને ઉચ્ચ શિક્ષણ સુધારવા માટેના બે પ્રોજેક્ટ્સ માટે 524.88 મિલિયન ડોલર (આશરે 52.49 કરોડ ડોલર) મંજૂર કર્યા?",
+        "options": ["કર્ણાટક", "તમિલનાડુ", "મહારાષ્ટ્ર", "આંધ્રપ્રદેશ"],
+        "explanation": "ADBએ 4 ડિસેમ્બર 2026ના રોજ કર્ણાટક માટે 524.88 મિલિયન ડોલર (આશરે 52.49 કરોડ ડોલર) મંજૂર કર્યા. 34.133 કરોડ ડોલરના કર્ણાટક ગ્રામીણ માર્ગ સુધારણા પ્રોજેક્ટ હેઠળ તમામ 31 જિલ્લાઓમાં 5,000 કિમીથી વધુ ગ્રામીણ રસ્તાઓ સુધારવામાં આવશે, જેથી આશરે 5 લાખ રહેવાસીઓનો બજાર, આરોગ્ય કેન્દ્રો અને શાળાઓ સુધીનો મુસાફરી સમય અડધો થાય. 18.353 કરોડ ડોલરના કર્ણાટક ઉચ્ચ શિક્ષણ પરિવર્તન પ્રોજેક્ટ હેઠળ 53 સરકારી ફર્સ્ટ ગ્રેડ કોલેજો સુધારાશે, 14 પોલિટેકનિકને મોડેલ પોલિટેકનિક બનાવાશે અને ઉદ્યોગ સાથે જોડાયેલાં 10 સેન્ટર્સ ઓફ એક્સેલન્સ સ્થપાશે; સ્નાતકોની રોજગારીમાં 20 ટકા-પોઈન્ટ વધારાનું લક્ષ્ય છે. ADBની સ્થાપના 1966માં થઈ હતી, તેના 69 સભ્યો છે અને મુખ્યાલય ફિલિપાઈન્સના મનીલામાં છે."
+      }
+    },
+    {
+      "category": "States",
+      "question": "On 4 December 2026, the West Bengal Cabinet chaired by Chief Minister Suvendu Adhikari decided to rename the state secretariat 'Nabanna'. What is its new name?",
+      "options": ["Janata Bhawan", "Lok Bhavan", "Mahakaran", "Seva Bhawan"],
+      "answer": 3,
+      "explanation": "The West Bengal Cabinet approved renaming Nabanna as 'Seva Bhawan' on 4 December 2026; ministers Tapas Roy and Dipak Burman announced the decision, saying the state's main administrative office exists to serve the people ('seva' means service). Nabanna, located in Howrah near Kolkata in a building owned by the Hooghly River Bridge Commissioners, became the secretariat in 2013 when the Mamata Banerjee government shifted out of the historic Writers' Buildings (Mahakaran) in central Kolkata. Kolkata is the capital of West Bengal.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ મુખ્યમંત્રી શુભેન્દુ અધિકારીની અધ્યક્ષતામાં પશ્ચિમ બંગાળ કેબિનેટે રાજ્ય સચિવાલય 'નબાન્ન'નું નામ બદલવાનો નિર્ણય લીધો. તેનું નવું નામ શું છે?",
+        "options": ["જનતા ભવન", "લોક ભવન", "મહાકરણ", "સેવા ભવન"],
+        "explanation": "પશ્ચિમ બંગાળ કેબિનેટે 4 ડિસેમ્બર 2026ના રોજ નબાન્નનું નામ 'સેવા ભવન' કરવાની મંજૂરી આપી; મંત્રીઓ તાપસ રોય અને દીપક બર્મને આ નિર્ણયની જાહેરાત કરતાં કહ્યું કે રાજ્યનું મુખ્ય વહીવટી કાર્યાલય જનતાની સેવા માટે છે ('સેવા' એટલે service). કોલકાતા નજીક હાવડામાં હુગલી રિવર બ્રિજ કમિશનર્સની માલિકીની ઈમારતમાં આવેલું નબાન્ન 2013માં સચિવાલય બન્યું હતું, જ્યારે મમતા બેનર્જી સરકાર મધ્ય કોલકાતાની ઐતિહાસિક રાઈટર્સ બિલ્ડિંગ (મહાકરણ)માંથી ત્યાં સ્થળાંતરિત થઈ હતી. કોલકાતા પશ્ચિમ બંગાળની રાજધાની છે."
+      }
+    },
+    {
+      "category": "Environment",
+      "question": "At a national workshop marking four years of Project Cheetah on International Cheetah Day (4 December 2026), Union Environment Minister Bhupender Yadav said India's cheetah population had reached how many?",
+      "options": ["47", "58", "66", "72"],
+      "answer": 2,
+      "explanation": "Bhupender Yadav inaugurated the workshop 'Four Years of Project Cheetah' in New Delhi on 4 December 2026, organised by the National Tiger Conservation Authority (NTCA) with the Wildlife Institute of India and the Madhya Pradesh Forest Department. India now has 66 cheetahs, including 47 born in India, with a cub survival rate of 69%. Cheetahs came from Namibia (8, September 2022), South Africa (12, February 2023) and Botswana (9, 2026); besides Kuno National Park, some were moved to Gandhi Sagar and Nauradehi sanctuaries. A 2027–2031 roadmap is being prepared. International Cheetah Day was started in 2010 by Dr Laurie Marker of the Cheetah Conservation Fund.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ આંતરરાષ્ટ્રીય ચિત્તા દિવસે પ્રોજેક્ટ ચિત્તાનાં ચાર વર્ષ નિમિત્તે યોજાયેલી રાષ્ટ્રીય કાર્યશાળામાં કેન્દ્રીય પર્યાવરણ મંત્રી ભૂપેન્દ્ર યાદવે ભારતમાં ચિત્તાઓની સંખ્યા કેટલી થઈ હોવાનું જણાવ્યું?",
+        "options": ["47", "58", "66", "72"],
+        "explanation": "ભૂપેન્દ્ર યાદવે 4 ડિસેમ્બર 2026ના રોજ નવી દિલ્હીમાં 'ફોર યર્સ ઓફ પ્રોજેક્ટ ચિત્તા' કાર્યશાળાનું ઉદ્ઘાટન કર્યું, જેનું આયોજન રાષ્ટ્રીય વાઘ સંરક્ષણ સત્તામંડળ (NTCA)એ ભારતીય વન્યજીવ સંસ્થા અને મધ્યપ્રદેશ વન વિભાગ સાથે મળીને કર્યું હતું. ભારતમાં હવે 66 ચિત્તા છે, જેમાંથી 47 ભારતમાં જન્મેલા છે, અને બચ્ચાંનો જીવિત રહેવાનો દર 69% છે. ચિત્તા નામિબિયા (8, સપ્ટેમ્બર 2022), દક્ષિણ આફ્રિકા (12, ફેબ્રુઆરી 2023) અને બોત્સ્વાના (9, 2026)થી લવાયા હતા; કુનો નેશનલ પાર્ક ઉપરાંત કેટલાકને ગાંધી સાગર અને નૌરાદેહી અભયારણ્યમાં ખસેડાયા છે. 2027–2031નો રોડમેપ તૈયાર થઈ રહ્યો છે. આંતરરાષ્ટ્રીય ચિત્તા દિવસની શરૂઆત 2010માં ચિત્તા કન્ઝર્વેશન ફંડનાં ડૉ. લૉરી માર્કરે કરી હતી."
+      }
+    },
+    {
+      "category": "Defence",
+      "question": "On 4 December 2026, Defence Minister Rajnath Singh invited about 120 diplomats from 93 countries to the 16th edition of Aero India (8–12 February 2027). Where will it be held?",
+      "options": ["Air Force Station Yelahanka, Bengaluru", "Hindon Air Force Station, Ghaziabad", "Air Force Station Hakimpet, Hyderabad", "Air Force Station Jodhpur"],
+      "answer": 0,
+      "explanation": "Addressing an Ambassadors' Round Table Conference in New Delhi on 4 December 2026, Rajnath Singh invited defence ministers, service chiefs and industry leaders to Aero India 2027 at Air Force Station Yelahanka, Bengaluru, and urged co-development and co-production beyond buyer–seller ties. It will be the first edition after Operation Sindoor; the theme is reported as MITRA (Mutual, Innovation, Technology and Resilience Alliances). He noted record defence production of about US$19.21 billion and exports of US$4.16 billion in FY 2025-26. Aero India is a biennial air show organised by the Ministry of Defence; the first edition was held in 1996.",
+      "gu": {
+        "question": "4 ડિસેમ્બર 2026ના રોજ સંરક્ષણ મંત્રી રાજનાથ સિંહે 93 દેશોના આશરે 120 રાજદ્વારીઓને એરો ઈન્ડિયાની 16મી આવૃત્તિ (8–12 ફેબ્રુઆરી 2027) માટે આમંત્રણ આપ્યું. તે ક્યાં યોજાશે?",
+        "options": ["એરફોર્સ સ્ટેશન યેલહંકા, બેંગલુરુ", "હિંડન એરફોર્સ સ્ટેશન, ગાઝિયાબાદ", "એરફોર્સ સ્ટેશન હકીમપેટ, હૈદરાબાદ", "એરફોર્સ સ્ટેશન જોધપુર"],
+        "explanation": "4 ડિસેમ્બર 2026ના રોજ નવી દિલ્હીમાં એમ્બેસેડર્સ રાઉન્ડ ટેબલ કોન્ફરન્સને સંબોધતાં રાજનાથ સિંહે સંરક્ષણ મંત્રીઓ, સેના પ્રમુખો અને ઉદ્યોગ જગતના આગેવાનોને બેંગલુરુના એરફોર્સ સ્ટેશન યેલહંકા ખાતે યોજાનાર એરો ઈન્ડિયા 2027માં આમંત્રિત કર્યા અને માત્ર ખરીદ-વેચાણથી આગળ વધીને સહ-વિકાસ અને સહ-ઉત્પાદન પર ભાર મૂક્યો. ઓપરેશન સિંદૂર પછીની આ પ્રથમ આવૃત્તિ હશે; તેની થીમ MITRA (Mutual, Innovation, Technology and Resilience Alliances) હોવાનું જણાવાયું છે. તેમણે નાણાકીય વર્ષ 2025-26માં આશરે 1,921 કરોડ ડોલરના વિક્રમી સંરક્ષણ ઉત્પાદન અને 416 કરોડ ડોલરની નિકાસનો ઉલ્લેખ કર્યો. એરો ઈન્ડિયા સંરક્ષણ મંત્રાલય દ્વારા દર બે વર્ષે યોજાતો એર શો છે; તેની પ્રથમ આવૃત્તિ 1996માં યોજાઈ હતી."
+      }
+    }
+  ],
+  "sources": [
+    { "name": "RBI: Monetary Policy Statement, 2026-27 (December 2–4, 2026)", "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116" },
+    { "name": "ADB: ADB Approves Over $524 Million to Improve Rural Roads and Higher Education in Karnataka, India", "url": "https://www.adb.org/news/adb-approves-over-524-million-improve-rural-roads-and-higher-education-karnataka-india" },
+    { "name": "ThePrint: Bengal govt renames state secretariat Nabanna as Seva Bhawan", "url": "https://theprint.in/india/bengal-govt-renames-state-secretariat-nabanna-as-seva-bhawan/3117956/" },
+    { "name": "The Hans India: India and Angola sign seven MoUs, agreements after second Joint Commission Meeting", "url": "https://www.thehansindia.com/news/cities/new-delhi/india-and-angola-sign-seven-mous-agreements-after-second-joint-commission-meeting-1148459" },
+    { "name": "DD India: Project Cheetah moves towards stabilisation with 66 animals", "url": "https://ddindia.co.in/2026/12/project-cheetah-moves-towards-stabilisation-with-66-animals-bhupender-yadav-calls-for-long-term-conservation-roadmap/" }
+  ]
+}
