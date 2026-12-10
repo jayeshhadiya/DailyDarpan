@@ -6,6 +6,7 @@ import { ProgressService } from '@core/services/progress.service';
 import { ThemeService } from '@core/services/theme.service';
 import { Footer } from '@layout/footer/footer';
 import { Navbar } from '@layout/navbar/navbar';
+import { TabBar } from '@layout/tab-bar/tab-bar';
 import { ScrollToTop } from '@shared/components/scroll-to-top/scroll-to-top';
 import { TelegramFloat } from '@shared/components/telegram-float/telegram-float';
 
@@ -13,14 +14,18 @@ import { TelegramFloat } from '@shared/components/telegram-float/telegram-float'
   selector: 'app',
   template: `
   <navbar/>
-  <main class="max-w-screen-lg mx-auto px-4 md:px-10 my-28 overflow-x-clip min-h-screen">
+  <!-- min-h keeps the footer low on short pages without leaving a screen of empty space. -->
+  <main class="max-w-screen-lg mx-auto px-4 md:px-10 mt-24 mb-16 lg:mt-28 overflow-x-clip min-h-[60vh]">
     <router-outlet/>
     <scroll-to-top/>
     <telegram-float/>
   </main>
   <foot-note/>
+  <!-- Room under the footer for the phone tab bar. -->
+  <div class="h-16 lg:hidden" aria-hidden="true"></div>
+  <tab-bar/>
   `,
-  imports: [Footer, RouterOutlet, Navbar, ScrollToTop, TelegramFloat],
+  imports: [Footer, RouterOutlet, Navbar, ScrollToTop, TabBar, TelegramFloat],
   encapsulation: ViewEncapsulation.None,
 })
 export class App {

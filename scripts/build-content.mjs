@@ -35,6 +35,20 @@ const isRealDate = (date) => {
 };
 
 const errors = [];
+// Coaching and exam-prep sites: they copy the news (mistakes included), so a day should cite the official
+// page (PIB, a ministry, RBI, ISRO…) or a newspaper instead. Only a warning, for days not yet in a month folder.
+const coachingSites = ['affairscloud.com', 'bankersadda.com', 'ssbcrackexams.com', 'c4scourses.in', 'gktoday.in', 'cracktarget.com',
+  'thetargetclasses.com', 'bankexamstoday.com', 'vajiramandravi.com', 'gknow.in', 'edudose.com', 'legacyias.com', 'insightsonindia.com',
+  'adda247.com', 'testbook.com', 'jagranjosh.com', 'byjus.com', 'drishtiias.com', 'nextias.com', 'iasgyan.in', 'studyiq.com'];
+const isCoachingSite = (url) => {
+  try {
+    const host = new URL(url).hostname;
+    return coachingSites.some((site) => host === site || host.endsWith(`.${site}`));
+  } catch {
+    return false;
+  }
+};
+const warnings = [];
 // Where each date's file is, to catch the same day twice and to build the loaders.
 const fileOf = {};
 const days = dayFiles
@@ -75,6 +89,10 @@ const days = dayFiles
         if (!Array.isArray(q.gu.options) || q.gu.options.length !== q.options?.length) fail(`${at} "gu" must have the same number of options as the English`);
         else if (new Set(q.gu.options).size !== q.gu.options.length) fail(`${at} "gu" has the same option twice`);
       }
+    });
+    (day.sources ?? []).forEach((source) => {
+      if (!source?.url || !/^https?:\/\//.test(source.url)) fail(`source "${source?.name}" needs an http(s) "url"`);
+      else if (!folder && isCoachingSite(source.url)) warnings.push(`content/days/${path}: "${source.name}" is a coaching site; cite the official page or a newspaper instead`);
     });
     return day;
   })
@@ -136,6 +154,8 @@ writeFileSync(join(root, 'src/app/content/content.generated.ts'), generated);
 
 const enPages = [
   { path: '/', lastmod: days[0]?.date },
+  { path: '/archive', lastmod: days[0]?.date },
+  { path: '/mock-test', lastmod: days[0]?.date },
   { path: '/about' },
   { path: '/privacy' },
   ...days.map((day) => ({ path: `/current-affairs/${day.date}`, lastmod: day.date })),
@@ -187,4 +207,5 @@ console.log(`Content OK: ${days.length} days, ${summaries.reduce((sum, day) => s
 if (archived.length) console.log(`Moved ${archived.length} day file(s) into their month folder: ${[...new Set(archived.map((date) => `content/days/${date.slice(0, 7)}/`))].join(', ')}`);
 console.log(`Monthly PDFs: ${completeMonths.length ? `${completeMonths.join(', ')} (${built} rebuilt)` : 'none yet (no month is complete)'}`);
 console.log(`Share images: ${imagesBuilt} drawn`);
+if (warnings.length) console.warn(`Source warnings:\n  ${warnings.join('\n  ')}`);
 if (untranslated.length) console.log(`Not fully in Gujarati yet (shown in English on Gujarati pages): ${untranslated.join(', ')}`);

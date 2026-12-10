@@ -44,6 +44,10 @@ npm run preview    # serve the built site locally
    `src/app/i18n/categories.gu.json`. A question without `gu` is shown in English on Gujarati pages,
    with a note.
 
+   For `sources`, link the official page where you can (pib.gov.in, a ministry, RBI, ISRO, the event's own site) or a
+   newspaper, not a coaching or current-affairs site: those copy the news, mistakes included. `npm run content` warns
+   about coaching-site links in the running month.
+
 3. Run `npm run content` to check the file. It reports mistakes such as a wrong `answer` index, a date that
    doesn't match the file name or a `gu` block with a different number of options, and lists days not yet in Gujarati. If `npm start` is already running, restart it to pick up the new day.
 
@@ -103,7 +107,7 @@ default theme color, `telegramUrl`, `gaMeasurementId` and `launchDate` (the firs
 only have sample days, so their PDF and their card on the Monthly page carry a yellow "Demo PDF" note). The "Join on Telegram" buttons stay hidden until `telegramUrl` is set.
 
 Google Analytics 4 (`src/app/core/services/analytics.service.ts`) loads only on the live site, not on localhost or during
-the build. Besides page views it records `quiz_complete` (score), `share` (which button; quiz or score),
+the build. Besides page views it records `quiz_complete` (score), `mock_test_complete` (score, scope, timer), `share` (which button; quiz or score),
 `telegram_join` (which button) and `language_switch`. If you change what is recorded, update the Privacy page text in `src/app/i18n/strings.ts`.
 
 All UI text (buttons, headings, messages) in both languages is in `src/app/i18n/strings.ts`.
@@ -118,7 +122,8 @@ All UI text (buttons, headings, messages) in both languages is in `src/app/i18n/
 | `scripts/build-images.mjs` | Draws the link preview pictures in `public/og` and the app icons (called by `build-content.mjs`) |
 | `src/app/content/` | Question types, month grouping and route resolvers; `content.generated.ts` is generated, don't edit it |
 | `src/app/i18n/` | UI text in Gujarati and English, and `LangService` (current language, `/gu` links, month names) |
-| `src/app/pages/` | Home, day quiz, month compilation, about, privacy and 404 pages |
+| `src/app/pages/` | Home, day quiz, all quizzes (`/archive`), month compilation, mock test, about, privacy and 404 pages |
+| `src/app/data/mock-tests.data.ts` | The exam-wise mock tests on the home page; one without a `path` shows as "Coming soon" |
 | `src/app/app.routes.server.ts` | Which pages are prerendered (every day and month) |
 
 Each day's questions are a separate small file that the browser downloads only when that day or month is opened,

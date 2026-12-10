@@ -20,6 +20,10 @@ export const latestDay = daySummaries[0];
 // Address of the newest quiz ("latest quiz"), or the home page while there is none.
 export const latestQuizPath = latestDay ? `/current-affairs/${latestDay.date}` : '/';
 
+// Where "Monthly" in the menu goes: the newest month with its PDF ready, or the running month while there is none.
+const monthlyKey = monthPdfs[0] ?? months[0]?.key;
+export const monthlyPagePath = monthlyKey ? `/current-affairs/month/${monthlyKey}` : undefined;
+
 // Address of a complete month's compilation PDF in `lang` (built by scripts/build-pdfs.mjs),
 // or undefined while the month is still running.
 export function monthPdfPath(month: string, lang: Lang): string | undefined {

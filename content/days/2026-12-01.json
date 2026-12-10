@@ -123,9 +123,15 @@
     }
   ],
   "sources": [
-    { "name": "AffairsCloud: Current Affairs 2 December 2026", "url": "https://affairscloud.com/current-affairs-2-december-2026/" },
-    { "name": "C4S Courses: Daily Current Affairs 02 December 2026", "url": "https://c4scourses.in/current-affairs/daily-current-affairs-dca-02-december-2026/" },
-    { "name": "BankExamsToday: Current Affairs One-Liner 1st & 2nd December 2026", "url": "https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-1st-2nd.html" },
+    { "name": "News On AIR: World AIDS Day observed with focus on equitable access to prevention and treatment", "url": "https://newsonair.gov.in/world-aids-day-observed-today-to-raise-awareness-about-hiv/" },
+    { "name": "WION: BSF marks 62 years of service, sacrifice and commitment to nation", "url": "https://www.wionews.com/india-news/bsf-marks-62-years-of-service-sacrifice-and-commitment-to-nation-1796195442603" },
+    { "name": "Axios: Warren Buffett dies at 96", "url": "https://www.axios.com/2026/12/01/warren-buffett-dies-berkshire-hathaway-obitutary" },
+    { "name": "Deccan Chronicle: The Oxford Word of The Year 2026 Is slopaganda", "url": "https://www.deccanchronicle.com/amp/lifestyle/booksart/the-oxford-word-of-the-year-2026-is-slopaganda-2009736" },
+    { "name": "DD India: Scientist Jagannath Nayak appointed as new DRDO Chairman", "url": "https://ddindia.co.in/2026/12/scientist-jagannath-nayak-appointed-as-new-drdo-chairman/" },
+    { "name": "News On AIR: President Murmu inaugurates 27th Hornbill Festival at Kisama on Nagaland's 64th Statehood Day", "url": "https://newsonair.gov.in/president-murmu-inaugurates-27th-hornbill-festival-at-kisama-on-nagalands-64th-statehood-day/" },
+    { "name": "Al Jazeera: New Zealand-India series drawn as rain washes out second Test", "url": "https://www.aljazeera.com/sports/2026/12/1/new-zealand-india-series-drawn-as-rain-washes-out-second-test" },
+    { "name": "ThePrint: India enters High Human Development club for first time, ranks 127th in UNDP's 2026 report", "url": "https://theprint.in/india/india-enters-high-human-development-club-for-first-time-ranks-127th-in-undps-2026-report/3115437/" },
+    { "name": "Telangana Today: Air India expands European connectivity through KM Malta partnership", "url": "https://telanganatoday.com/air-india-expands-european-connectivity-through-km-malta-partnership" },
     { "name": "ThePrint: Lok Sabha vote on Delimitation Bill", "url": "https://theprint.in/politics/who-skipped-who-switched-lok-sabha-vote-on-delimitation-bill-exposes-india-bloc-rifts/3114640/" }
   ]
 }

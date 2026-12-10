@@ -18,7 +18,7 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
   template: `
   @let t = lang.t();
   <div class="mx-auto max-w-3xl">
-    <a [routerLink]="lang.path('/')" fragment="days" class="mb-6 inline-block text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline">{{ t.allDays }}</a>
+    <a [routerLink]="lang.path('/archive')" class="mb-6 inline-block text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline">{{ t.allDays }}</a>
     <header class="flex flex-col items-center gap-3 text-center">
       <span class="rounded-full border border-primary-500 px-3 py-1 text-xs font-semibold uppercase tracking-widest text-primary-600 dark:text-primary-400">{{ t.monthlyCompilation }}</span>
       <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white lg:text-4xl">{{ t.monthlyPdfsTitle }}</h1>
@@ -29,7 +29,7 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
     </div>
 
     <ul class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2">
-      @for (m of cards(); track m.key) {
+      @for (m of readyCards(); track m.key) {
         @let label = lang.monthLabel(m.key);
         <li [id]="'pdf-' + m.key" [attr.aria-current]="m.key === selected().key ? 'page' : null"
           class="flex aspect-square flex-col items-center justify-center gap-4 rounded-2xl border-2 p-6 text-center"
@@ -54,12 +54,22 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
               <a [href]="file" [attr.download]="'DailyDarpan-' + m.key + '-' + lang.lang() + '.pdf'"
                 class="rounded-lg border border-primary-500 px-5 py-2.5 text-sm font-medium text-primary-700 dark:text-primary-300 hover:bg-primary-500 hover:text-white">{{ t.downloadPdf }}</a>
             </div>
-          } @else {
-            <p class="max-w-xs text-sm text-gray-500 dark:text-gray-400">{{ t.pdfAfterMonth }}</p>
           }
         </li>
       }
     </ul>
+
+    @for (m of runningCards(); track m.key) {
+      @let label = lang.monthLabel(m.key);
+      <div [id]="'pdf-' + m.key" class="mt-6 flex flex-col items-center gap-3 rounded-2xl border border-dashed p-5 text-center sm:flex-row sm:justify-between sm:text-left"
+        [class]="m.key === selected().key ? 'border-primary-500 bg-primary-50 dark:bg-gray-800/60' : 'border-gray-300 dark:border-gray-700'">
+        <div>
+          <h2 class="font-semibold text-gray-900 dark:text-white">{{ t.pdfCardTitle(label) }}</h2>
+          <p class="text-sm text-gray-600 dark:text-gray-400">{{ t.pdfAfterMonth }} {{ t.monthSoFar(label, m.days) }}.</p>
+        </div>
+        <a [routerLink]="lang.path('/archive')" class="shrink-0 rounded-lg border border-primary-500 px-4 py-2 text-sm font-medium text-primary-700 dark:text-primary-300 hover:bg-primary-500 hover:text-white">{{ t.dayWiseQuizzes }} →</a>
+      </div>
+    }
 
     <div class="mt-12">
       <ca-telegram-join variant="card"/>
@@ -79,6 +89,7 @@ export class MonthPage {
   cards = computed(() => months.map(m => ({
     key: m.key,
     total: m.days.reduce((sum, day) => sum + day.count, 0),
+    days: m.days.length,
     pdf: monthPdfPath(m.key, this.lang.lang()),
     // Days are newest first, so the sample runs from the last one to the first.
     demo: isDemoMonth(m.key) ? {
@@ -87,6 +98,9 @@ export class MonthPage {
       month: new Date(`${m.key}-01`).toLocaleDateString(this.lang.lang() === 'gu' ? 'gu-IN' : 'en-US', { month: 'long', timeZone: 'UTC' }),
     } : undefined,
   })));
+
+  readyCards = computed(() => this.cards().filter(m => m.pdf));
+  runningCards = computed(() => this.cards().filter(m => !m.pdf));
 
   constructor() {
     effect(() => {

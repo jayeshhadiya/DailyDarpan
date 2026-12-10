@@ -8,7 +8,7 @@ import { LangService } from '@i18n/lang.service';
 @Component({
   selector: 'scroll-to-top',
   template: `
-  <div class="scroll-to-top fixed bottom-4 right-4 transition-all delay-200 ease-in-out z-50"
+  <div class="scroll-to-top fixed bottom-20 right-4 lg:bottom-4 transition-all delay-200 ease-in-out z-50"
   [ngClass]="windowScrolled() ? 'show-scrollTop opacity-100 visible' : 'opacity-0 invisible'">
     <button [attr.aria-label]="lang.t().scrollTop" type="button" class="bg-primary p-3 rounded-full" (click)="scrollToTop()">
       <icon

@@ -1,7 +1,7 @@
 import { Component, ElementRef, ViewEncapsulation, afterRenderEffect, computed, effect, inject, input, signal, viewChild } from '@angular/core';
 import { DatePipe, formatDate } from '@angular/common';
 import { RouterLink } from '@angular/router';
-import { isTranslated, localizeQuestion, questionId } from '@content/content';
+import { isTranslated, localizeQuestion, monthPdfPath, questionId } from '@content/content';
 import { daySummaries } from '@content/content.generated';
 import { CurrentAffairsDay } from '@content/content.schema';
 import { AnalyticsService } from '@core/services/analytics.service';
@@ -23,25 +23,22 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
   @let t = lang.t();
   @let locale = lang.locale();
   <div class="mx-auto max-w-2xl">
-    <a [routerLink]="lang.path('/')" fragment="days" class="mb-6 inline-block text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline">{{ t.allDays }}</a>
-    <header class="flex flex-col items-center gap-3 border-b border-gray-200 dark:border-gray-800 pb-8 text-center">
-      <span class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary-500 text-2xl font-bold text-white" aria-hidden="true">?</span>
-      <h1 class="text-3xl font-bold tracking-tight text-gray-900 dark:text-white lg:text-4xl">{{ t.dayTitle }}</h1>
-      @if (day(); as d) {
-        <p class="text-lg font-medium text-primary-600 dark:text-primary-400">{{ d.date | date: 'EEEE, d MMMM y' : undefined : locale }}</p>
-      }
-      <p class="max-w-md text-gray-600 dark:text-gray-400">{{ t.tapOption }}</p>
+    <a [routerLink]="lang.path('/archive')" class="mb-4 inline-block text-sm font-medium text-primary-600 dark:text-primary-400 hover:underline">{{ t.allDays }}</a>
+    <!-- The date is part of the heading: it is what people search for ("current affairs 10 December 2026"). -->
+    <header class="flex flex-col items-center gap-1 text-center">
+      <p class="text-sm font-medium text-gray-500 dark:text-gray-400">{{ day().date | date: 'EEEE' : undefined : locale }}</p>
+      <h1 class="text-2xl font-bold tracking-tight text-gray-900 dark:text-white sm:text-3xl lg:text-4xl">
+        {{ t.dayTitle }} <span class="text-primary-600 dark:text-primary-400">{{ day().date | date: 'd MMMM y' : undefined : locale }}</span>
+      </h1>
+      <p class="mt-1 text-sm text-gray-600 dark:text-gray-400">{{ t.tapOption }}</p>
     </header>
 
     @if (!translated()) {
       <p class="mt-6 rounded-lg bg-gray-50 dark:bg-gray-800/60 p-3 text-center text-sm text-gray-600 dark:text-gray-300" role="note">{{ t.notTranslated }}</p>
     }
 
-    <div class="mt-6 flex justify-center">
+    <div class="mt-4 flex justify-center">
       <ca-date-picker [dates]="dates" [selected]="day().date" [label]="t.chooseAnotherDay"/>
-    </div>
-    <div class="mt-4">
-      <ca-share [text]="t.shareQuizText(shortDate(), day().questions.length, pageUrl())" [url]="pageUrl()"/>
     </div>
 
     @if (monthDays().length > 1) {
@@ -107,6 +104,13 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
         </div>
       }
 
+      @if (!finished()) {
+        <div class="mt-10 flex flex-col items-center gap-2 text-center">
+          <p class="text-sm font-semibold text-gray-900 dark:text-white">{{ t.shareThisQuiz }}</p>
+          <ca-share [text]="t.shareQuizText(shortDate(), d.questions.length, pageUrl())" [url]="pageUrl()"/>
+        </div>
+      }
+
       <nav class="mt-10 grid grid-cols-2 gap-3" [attr.aria-label]="t.otherDays">
         @if (older(); as o) {
           <a [routerLink]="lang.path('/current-affairs/' + o.date)" rel="prev" [class]="dayNavClass">
@@ -125,23 +129,34 @@ import { TelegramJoin } from '@shared/components/telegram-join/telegram-join';
       <div class="mt-10 flex flex-col items-center gap-4 rounded-xl bg-primary-50 dark:bg-gray-800/60 p-6 text-center">
         <p class="font-semibold text-gray-900 dark:text-white">{{ t.revising }}</p>
         <div class="flex flex-wrap justify-center gap-3">
-          <a [routerLink]="lang.path('/current-affairs/month/' + d.date.slice(0, 7))" class="rounded-lg border border-primary-500 px-5 py-2.5 text-sm font-medium text-primary-700 dark:text-primary-300 hover:bg-primary-500 hover:text-white">
-            {{ t.pdfCardTitle(lang.monthLabel(d.date.slice(0, 7))) }}
-          </a>
+          @if (monthComplete()) {
+            <a [routerLink]="lang.path('/current-affairs/month/' + d.date.slice(0, 7))" class="rounded-lg border border-primary-500 px-5 py-2.5 text-sm font-medium text-primary-700 dark:text-primary-300 hover:bg-primary-500 hover:text-white">
+              {{ t.pdfCardTitle(lang.monthLabel(d.date.slice(0, 7))) }}
+            </a>
+          } @else {
+            <a [routerLink]="lang.path('/archive')" class="rounded-lg border border-primary-500 px-5 py-2.5 text-sm font-medium text-primary-700 dark:text-primary-300 hover:bg-primary-500 hover:text-white">
+              {{ t.monthSoFar(lang.monthLabel(d.date.slice(0, 7)), monthDays().length) }}
+            </a>
+          }
+          <a [routerLink]="lang.path('/mock-test')" class="rounded-lg bg-primary-500 px-5 py-2.5 text-sm font-medium text-white hover:bg-primary-600">{{ t.mockCta }}</a>
         </div>
       </div>
 
-      <div class="mt-10">
-        <ca-telegram-join variant="card" [heading]="t.likedQuizTitle" [text]="t.likedQuizText"/>
-      </div>
+      @if (!finished()) {
+        <div class="mt-10">
+          <ca-telegram-join variant="card" [heading]="t.likedQuizTitle" [text]="t.likedQuizText"/>
+        </div>
+      }
 
       @if (d.sources?.length) {
-        <p class="mt-8 text-xs text-gray-500 dark:text-gray-400">
-          {{ t.sources }}
-          @for (s of d.sources; track s.url; let last = $last) {
-            <a [href]="s.url" target="_blank" rel="noopener" class="underline hover:text-primary-600">{{ s.name }}</a>@if (!last) {, }
-          }
-        </p>
+        <details class="mt-8 text-xs text-gray-500 dark:text-gray-400">
+          <summary class="cursor-pointer font-medium hover:text-primary-600">{{ t.sourcesCount(d.sources!.length) }}</summary>
+          <ul class="mt-2 list-disc space-y-1 ps-5">
+            @for (s of d.sources; track s.url) {
+              <li><a [href]="s.url" target="_blank" rel="noopener" class="underline hover:text-primary-600">{{ s.name }}</a></li>
+            }
+          </ul>
+        </details>
       }
     }
   </div>
@@ -189,6 +204,8 @@ export class DayPage {
     return share >= 0.8 ? t.verdictHigh : share >= 0.5 ? t.verdictMid : t.verdictLow;
   });
   telegramUrl = site.telegramUrl;
+  // The month has its compilation PDF (it is complete).
+  monthComplete = computed(() => !!monthPdfPath(this.day().date.slice(0, 7), this.lang.lang()));
   answeredCount = computed(() => this.day().questions.filter((_, i) => this.choice(i) !== undefined).length);
   score = computed(() => this.day().questions.filter((q, i) => this.choice(i) === q.answer).length);
   private chips = viewChild<ElementRef<HTMLElement>>('chips');

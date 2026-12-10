@@ -47,6 +47,8 @@ export class AnalyticsService {
 export type AnalyticsEvent =
   // All questions of a day answered: { quiz_date, score, total }
   | 'quiz_complete'
+  // A mock test submitted: { score, total, scope: week | month | all, timed: 0 | 1, timed_out: 0 | 1 }
+  | 'mock_test_complete'
   // A Telegram link clicked: { placement }
   | 'telegram_join'
   // The ગુજ / EN picker used: { to }

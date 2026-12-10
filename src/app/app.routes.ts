@@ -24,6 +24,14 @@ const pages: Routes = [
     loadComponent: () => import('@pages/day/day.page').then(m => m.DayPage)
   },
   {
+    path: 'archive',
+    loadComponent: () => import('@pages/archive/archive.page').then(m => m.ArchivePage)
+  },
+  {
+    path: 'mock-test',
+    loadComponent: () => import('@pages/mock/mock.page').then(m => m.MockPage)
+  },
+  {
     path: 'about',
     loadComponent: () => import('@pages/about/about.page').then(m => m.AboutPage)
   },

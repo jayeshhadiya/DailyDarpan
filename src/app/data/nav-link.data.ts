@@ -1,17 +1,18 @@
-import { latestQuizPath, months } from '@content/content';
+import { latestQuizPath, monthlyPagePath } from '@content/content';
 
 export interface NavLink {
   // Key of the link text in STRINGS.
-  label: 'navHome' | 'navToday' | 'navMonthly' | 'navAbout';
+  label: 'navHome' | 'navToday' | 'navMonthly' | 'navMock' | 'navAbout';
   // English (default) path; LangService.path() adds /gu for Gujarati.
   path: string;
 }
 
-// "Latest quiz" and "This month" always point at the newest content.
+// "Latest quiz" always points at the newest day, "Monthly" at the newest ready PDF.
 const navLinkData: NavLink[] = [
   { label: 'navHome', path: '/' },
   ...(latestQuizPath !== '/' ? [{ label: 'navToday' as const, path: latestQuizPath }] : []),
-  ...(months[0] ? [{ label: 'navMonthly' as const, path: `/current-affairs/month/${months[0].key}` }] : []),
+  ...(monthlyPagePath ? [{ label: 'navMonthly' as const, path: monthlyPagePath }] : []),
+  ...(latestQuizPath !== '/' ? [{ label: 'navMock' as const, path: '/mock-test' }] : []),
   { label: 'navAbout', path: '/about' },
 ];
 
